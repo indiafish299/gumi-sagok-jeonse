@@ -1,0 +1,2469 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>구미 사곡고 발령 대비 전세 매물·커뮤니티 후기·매물사진 총정리</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-alt: #f0f4f9;
+      --ink: #162032;
+      --ink-sub: #4b5a70;
+      --ink-muted: #6c7a8e;
+      --border: #dde4ee;
+      --primary: #0f5c8c;
+      --primary-soft: #e7f2f9;
+      --safe: #0d7a5f;
+      --safe-soft: #e6f6f1;
+      --warn: #b45309;
+      --warn-soft: #fef3e2;
+      --danger: #b91c1c;
+      --danger-soft: #fdecec;
+      --radius: 16px;
+      --radius-sm: 10px;
+      --shadow: 0 2px 10px rgb(15 23 42 / 0.05), 0 1px 2px rgb(15 23 42 / 0.04);
+      --shadow-lg: 0 12px 32px rgb(15 23 42 / 0.14);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    img { max-width: 100%; display: block; }
+    button { font: inherit; cursor: pointer; }
+    :focus-visible { outline: 2.5px solid var(--primary); outline-offset: 2px; }
+
+    .container { max-width: 1280px; margin-inline: auto; padding-inline: clamp(14px, 3vw, 28px); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0c3d5e 0%, #0f5c8c 55%, #167a8a 100%);
+      color: #fff;
+      padding-block: clamp(28px, 5vw, 48px) clamp(24px, 4vw, 38px);
+    }
+    .hero-eyebrow {
+      display: inline-flex; gap: 8px; align-items: center;
+      padding: 4px 12px; border-radius: 999px;
+      background: rgb(255 255 255 / 0.15);
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.01em;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.5rem, 3.2vw, 2.2rem);
+      line-height: 1.25; font-weight: 800; letter-spacing: -0.02em;
+    }
+    .hero-sub {
+      margin: 0 0 22px; color: rgb(255 255 255 / 0.88);
+      font-size: clamp(0.92rem, 1.4vw, 1.02rem); max-width: 780px;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+    }
+    .kpi-card {
+      background: rgb(255 255 255 / 0.12);
+      border: 1px solid rgb(255 255 255 / 0.22);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      backdrop-filter: blur(6px);
+    }
+    .kpi-label { font-size: 0.78rem; color: rgb(255 255 255 / 0.8); margin-bottom: 4px; }
+    .kpi-value { font-size: 1.18rem; font-weight: 800; line-height: 1.25; }
+    .kpi-note { font-size: 0.77rem; color: rgb(255 255 255 / 0.78); margin-top: 3px; }
+
+    /* Sticky Section Nav */
+    .top-nav {
+      position: sticky; top: 0; z-index: 20;
+      background: rgb(255 255 255 / 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .top-nav-inner {
+      display: flex; gap: 4px; overflow-x: auto; padding-block: 8px;
+      scrollbar-width: none;
+    }
+    .top-nav-inner::-webkit-scrollbar { display: none; }
+    .nav-pill {
+      flex: none; padding: 7px 14px; border-radius: 999px;
+      font-size: 0.86rem; font-weight: 600; color: var(--ink-sub);
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav-pill:hover { background: var(--surface-alt); color: var(--primary); text-decoration: none; }
+
+    /* Sections */
+    section, .complex-card { scroll-margin-top: 64px; }
+    section { padding-block: clamp(24px, 4vw, 40px); }
+    .sec-head { margin-bottom: 18px; }
+    .sec-head h2 {
+      margin: 0 0 6px; font-size: clamp(1.22rem, 2.2vw, 1.55rem);
+      font-weight: 800; letter-spacing: -0.02em;
+    }
+    .sec-head p { margin: 0; color: var(--ink-sub); font-size: 0.93rem; }
+
+    /* Badges */
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 2px 9px; border-radius: 999px;
+      font-size: 0.75rem; font-weight: 700; white-space: nowrap;
+    }
+    .b-primary { background: var(--primary-soft); color: var(--primary); }
+    .b-safe { background: var(--safe-soft); color: var(--safe); }
+    .b-warn { background: var(--warn-soft); color: var(--warn); }
+    .b-danger { background: var(--danger-soft); color: var(--danger); }
+    .b-gray { background: var(--surface-alt); color: var(--ink-sub); }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: 12px 16px;
+      box-shadow: var(--shadow); margin-bottom: 20px;
+    }
+    .filter-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .filter-label { font-size: 0.8rem; font-weight: 700; color: var(--ink-muted); margin-right: 4px; }
+    .chip {
+      border: 1px solid var(--border); background: #fff; color: var(--ink-sub);
+      border-radius: 999px; padding: 5px 12px; font-size: 0.82rem; font-weight: 600;
+      transition: all 0.15s;
+    }
+    .chip[aria-pressed="true"] {
+      background: var(--primary); border-color: var(--primary); color: #fff;
+    }
+    .sort-select {
+      margin-inline-start: auto;
+      padding: 6px 10px; border-radius: 8px;
+      border: 1px solid var(--border); background: #fff;
+      font-size: 0.84rem; color: var(--ink); font-weight: 600;
+    }
+
+    /* Complex Cards */
+    .complex-list { display: grid; gap: 22px; }
+    .complex-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .cpx-top {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
+      gap: 12px; padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(to right, #fafcff, #ffffff);
+    }
+    .cpx-title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 4px; }
+    .cpx-title-row h3 { margin: 0; font-size: 1.24rem; font-weight: 800; letter-spacing: -0.015em; }
+    .cpx-addr { font-size: 0.84rem; color: var(--ink-muted); }
+    .cpx-rating {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: #fffbeb; border: 1px solid #fde68a; color: #92400e;
+      padding: 5px 11px; border-radius: 999px; font-size: 0.84rem; font-weight: 700;
+    }
+
+    .cpx-body {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.25fr);
+      gap: 20px;
+      padding: 20px 22px;
+    }
+    @media (max-width: 880px) { .cpx-body { grid-template-columns: 1fr; } }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .gallery-item {
+      position: relative; padding: 0; border: 1px solid var(--border);
+      border-radius: 10px; overflow: hidden; background: var(--surface-alt);
+      aspect-ratio: 4 / 3;
+      cursor: zoom-in;
+    }
+    .gallery-item.is-first { grid-column: span 2; aspect-ratio: 16 / 9; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.25s; }
+    .gallery-item:hover img { transform: scale(1.03); }
+    .g-tag {
+      position: absolute; top: 8px; left: 8px;
+      background: rgb(15 23 42 / 0.72); color: #fff;
+      font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+    }
+    .gallery-empty {
+      border: 1px dashed #cbd5e1; border-radius: 10px;
+      background: var(--surface-alt); padding: 28px 16px;
+      text-align: center; color: var(--ink-muted); font-size: 0.86rem;
+    }
+    .gallery-note {
+      margin-top: 8px; font-size: 0.78rem; color: var(--ink-muted);
+    }
+
+    /* Spec Grid */
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px; margin-bottom: 14px;
+    }
+    @media (max-width: 520px) { .spec-grid { grid-template-columns: 1fr; } }
+    .spec-box {
+      background: var(--surface-alt); border-radius: 10px; padding: 9px 12px;
+      font-size: 0.82rem;
+    }
+    .spec-k { color: var(--ink-muted); font-size: 0.74rem; font-weight: 600; display: block; margin-bottom: 2px; }
+    .spec-v { color: var(--ink); font-weight: 700; }
+
+    /* Unit Listings inside Complex Card */
+    .unit-box {
+      border: 1px solid var(--border);
+      border-radius: 12px; padding: 12px 14px;
+      margin-bottom: 10px; background: #fbfdff;
+    }
+    .unit-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px;
+      margin-bottom: 6px;
+    }
+    .unit-name { font-weight: 800; font-size: 0.96rem; }
+    .unit-price { font-weight: 800; color: var(--primary); font-size: 1.04rem; }
+    .unit-meta { font-size: 0.82rem; color: var(--ink-sub); margin-bottom: 8px; }
+    .ratio-wrap { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 0.8rem; }
+    .ratio-bar {
+      flex: 1; height: 8px; border-radius: 999px; background: #e2e8f0; overflow: hidden;
+    }
+    .ratio-fill { height: 100%; border-radius: 999px; }
+    .fill-safe { background: var(--safe); }
+    .fill-warn { background: #d97706; }
+    .unit-desc {
+      font-size: 0.82rem; color: var(--ink);
+      background: #fff; border-left: 3px solid var(--primary);
+      padding: 6px 10px; border-radius: 0 6px 6px 0; margin-bottom: 8px;
+    }
+    .unit-warn {
+      font-size: 0.8rem; color: var(--warn); background: var(--warn-soft);
+      padding: 6px 10px; border-radius: 8px; margin-bottom: 8px; font-weight: 600;
+    }
+    .unit-foot {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;
+      font-size: 0.79rem; color: var(--ink-muted);
+    }
+    .btn-link {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 5px 11px; border-radius: 8px;
+      background: var(--primary); color: #fff; font-weight: 700; font-size: 0.79rem;
+    }
+    .btn-link:hover { background: #0c4b72; text-decoration: none; }
+
+    /* Tabs (Modern Web Guidance) */
+    .cpx-reviews { padding: 0 22px 20px; border-top: 1px solid var(--border); background: #fcfdff; }
+    .tablist {
+      display: flex; overflow-x: auto; gap: 2px;
+      border-bottom: 1px solid var(--border);
+      scrollbar-width: none;
+    }
+    .tablist::-webkit-scrollbar { display: none; }
+    [role="tab"] {
+      position: relative; flex: none;
+      background: transparent; border: 0;
+      padding: 11px 14px; font-size: 0.84rem; font-weight: 700;
+      color: var(--ink-muted);
+    }
+    [role="tab"][aria-selected="true"] {
+      color: var(--primary);
+    }
+    [role="tab"][aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      border-block-end: 3px solid var(--primary);
+    }
+    /* No padding/borders on role="tabpanel" itself (hidden="until-found" rule) */
+    .panel-inner { padding-top: 14px; }
+    .pros-cons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 640px) { .pros-cons { grid-template-columns: 1fr; } }
+    .pc-box { border-radius: 10px; padding: 12px 14px; font-size: 0.84rem; }
+    .pc-pros { background: var(--safe-soft); border: 1px solid #bfe7db; }
+    .pc-cons { background: var(--warn-soft); border: 1px solid #f7dbb0; }
+    .pc-box h4 { margin: 0 0 6px; font-size: 0.84rem; font-weight: 800; }
+    .pc-pros h4 { color: var(--safe); }
+    .pc-cons h4 { color: var(--warn); }
+    .pc-box ul { margin: 0; padding-left: 18px; }
+    .pc-box li { margin-bottom: 4px; }
+
+    .quote-list { display: grid; gap: 8px; }
+    .quote-item {
+      background: #fff; border: 1px solid var(--border);
+      border-radius: 10px; padding: 10px 13px; font-size: 0.84rem;
+    }
+    .quote-meta { font-size: 0.74rem; color: var(--ink-muted); font-weight: 700; margin-bottom: 3px; }
+
+    /* Responsive Table (Modern Web Guidance) */
+    .table-wrapper {
+      overflow: auto;
+      max-inline-size: 100%;
+      max-block-size: min(640px, 80vh);
+      container-type: inline-size;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    table.compare-tbl {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.81rem;
+    }
+    .compare-tbl caption {
+      text-align: left; padding: 12px 16px;
+      font-weight: 700; color: var(--ink-sub); font-size: 0.84rem;
+      background: #fafcff; border-bottom: 1px solid var(--border);
+    }
+    .compare-tbl thead { position: sticky; inset-block-start: 0; z-index: 2; }
+    .compare-tbl thead th {
+      background: #eef3f8; color: var(--ink);
+      font-weight: 800; text-align: left; padding: 10px 10px;
+      border-bottom: 1px solid var(--border); white-space: nowrap;
+    }
+    .compare-tbl tbody th, .compare-tbl tbody td {
+      padding: 9px 10px; border-bottom: 1px solid #edf1f6; vertical-align: middle; white-space: nowrap;
+    }
+    .compare-tbl tbody th {
+      position: sticky; inset-inline-start: 0; z-index: 1;
+      background: #fff; font-weight: 700; white-space: nowrap;
+    }
+    .compare-tbl tbody tr:hover td, .compare-tbl tbody tr:hover th { background: #f5f9fd; }
+    .sort-th {
+      background: transparent; border: 0; padding: 0; font: inherit; font-weight: 800;
+      color: inherit; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;
+    }
+    @container (width < 680px) {
+      .compare-tbl, .compare-tbl thead, .compare-tbl tbody,
+      .compare-tbl tr, .compare-tbl th, .compare-tbl td { display: block; }
+      .compare-tbl thead { display: none; }
+      .compare-tbl tr { margin: 12px; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+      .compare-tbl tbody th {
+        position: sticky; inset-block-start: 0; z-index: 2;
+        background: #eef3f8; border-bottom: 1px solid var(--border);
+      }
+      .compare-tbl td::before {
+        content: attr(data-label) ": ";
+        font-weight: 700; color: var(--ink-muted);
+      }
+    }
+
+    /* Simulator */
+    .sim-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); box-shadow: var(--shadow);
+      padding: 22px; display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px;
+    }
+    @media (max-width: 820px) { .sim-card { grid-template-columns: 1fr; } }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 0.82rem; font-weight: 700; color: var(--ink-sub); margin-bottom: 6px; }
+    .field select, .field input[type="number"] {
+      width: 100%; padding: 9px 12px; border-radius: 9px;
+      border: 1px solid var(--border); font-size: 0.92rem; color: var(--ink); background: #fff;
+    }
+    .radio-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .sim-out {
+      background: linear-gradient(160deg, #f3f8fc 0%, #eaf3f9 100%);
+      border: 1px solid #cce0ee; border-radius: 14px; padding: 18px;
+    }
+    .sim-total-label { font-size: 0.82rem; font-weight: 700; color: var(--primary); }
+    .sim-total { font-size: 2rem; font-weight: 900; color: var(--ink); margin: 4px 0 14px; letter-spacing: -0.02em; }
+    .sim-row {
+      display: flex; justify-content: space-between; font-size: 0.86rem;
+      padding: 6px 0; border-bottom: 1px dashed #c8dce8;
+    }
+    .sim-row:last-child { border-bottom: 0; }
+
+    /* Insight Cards */
+    .info-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px;
+    }
+    .info-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px;
+    }
+    .info-card h3 { margin: 0 0 10px; font-size: 1.04rem; font-weight: 800; display: flex; align-items: center; gap: 6px; }
+    .info-card ul { margin: 0; padding-left: 18px; font-size: 0.87rem; color: var(--ink-sub); }
+    .info-card li { margin-bottom: 6px; }
+    .info-card p { margin: 0 0 8px; font-size: 0.87rem; color: var(--ink-sub); }
+
+    /* Timeline */
+    .timeline {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px;
+      margin-top: 16px;
+    }
+    .tl-step {
+      background: var(--surface); border: 1px solid var(--border);
+      border-top: 4px solid var(--primary); border-radius: 12px;
+      padding: 14px 16px; box-shadow: var(--shadow);
+    }
+    .tl-date { font-size: 0.78rem; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
+    .tl-title { font-size: 0.94rem; font-weight: 800; margin-bottom: 4px; }
+    .tl-desc { font-size: 0.82rem; color: var(--ink-sub); }
+
+    /* Waitlist Cards */
+    .wait-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px;
+    }
+    .wait-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow);
+      display: flex; flex-direction: column;
+    }
+    .wait-img-btn {
+      border: 0; padding: 0; background: var(--surface-alt); aspect-ratio: 16/10; overflow: hidden; cursor: zoom-in;
+    }
+    .wait-img-btn img { width: 100%; height: 100%; object-fit: cover; }
+    .wait-body { padding: 16px; flex: 1; display: flex; flex-direction: column; gap: 8px; font-size: 0.84rem; }
+    .wait-body h3 { margin: 0; font-size: 1.04rem; font-weight: 800; }
+
+    /* Checklist & Clauses */
+    .check-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow);
+    }
+    .chk-item {
+      display: flex; align-items: flex-start; gap: 10px;
+      padding: 8px 6px; border-bottom: 1px solid #f0f3f8; font-size: 0.88rem; cursor: pointer;
+    }
+    .chk-item:last-child { border-bottom: 0; }
+    .chk-item input { margin-top: 4px; accent-color: var(--primary); inline-size: 17px; block-size: 17px; }
+    .chk-item.done span { text-decoration: line-through; color: var(--ink-muted); }
+
+    .clause-box {
+      background: #f8fafc; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px 14px; margin-top: 10px; font-size: 0.85rem;
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+    }
+    .btn-copy {
+      flex: none; padding: 5px 10px; border-radius: 7px;
+      border: 1px solid var(--primary); background: #fff; color: var(--primary);
+      font-size: 0.78rem; font-weight: 700;
+    }
+    .btn-copy:hover { background: var(--primary-soft); }
+
+    /* Lightbox Dialog (Modern Web Guidance) */
+    dialog#photo-lightbox {
+      border: 0; border-radius: 16px; padding: 0;
+      width: min(94vw, 980px); max-height: 92vh;
+      background: #0f172a; color: #f8fafc;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+    dialog#photo-lightbox[open] {
+      display: flex; flex-direction: column;
+    }
+    dialog:modal { overscroll-behavior: contain; }
+    dialog::backdrop {
+      background: rgb(2 6 23 / 0.78);
+      backdrop-filter: blur(4px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+    .lb-head {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 18px; border-bottom: 1px solid rgb(255 255 255 / 0.12);
+    }
+    .lb-head h2 { margin: 0; font-size: 0.96rem; font-weight: 700; }
+    .lb-close {
+      background: rgb(255 255 255 / 0.12); color: #fff; border: 0;
+      border-radius: 8px; padding: 6px 12px; font-weight: 700; font-size: 0.84rem;
+    }
+    .lb-close:hover { background: rgb(255 255 255 / 0.22); }
+    .lb-stage {
+      position: relative; flex: 1; display: grid; place-items: center;
+      min-height: 300px; max-height: 76vh; padding: 12px; background: #020617;
+    }
+    .lb-stage img {
+      max-width: 100%; max-height: 72vh; object-fit: contain; border-radius: 6px;
+    }
+    .lb-nav {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      background: rgb(15 23 42 / 0.75); color: #fff;
+      border: 1px solid rgb(255 255 255 / 0.22);
+      border-radius: 999px; width: 42px; height: 42px; font-size: 1.2rem;
+      display: grid; place-items: center;
+    }
+    .lb-prev { left: 12px; }
+    .lb-next { right: 12px; }
+    .lb-foot {
+      display: flex; justify-content: space-between; padding: 10px 18px;
+      font-size: 0.82rem; color: #cbd5e1; border-top: 1px solid rgb(255 255 255 / 0.12);
+    }
+
+    footer {
+      padding: 28px 0 42px; text-align: center;
+      font-size: 0.8rem; color: var(--ink-muted); border-top: 1px solid var(--border);
+      margin-top: 24px;
+    }
+    .muted-small { font-size: 0.78rem; color: var(--ink-muted); }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; overflow: hidden;
+      clip-path: inset(50%); white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-eyebrow">📍 경북 구미시 사곡고 발령 대비 · 2026.12.27 실시간 조사</div>
+      <h1>아파트 전세 매물 · 커뮤니티 후기 · 매물사진 총정리</h1>
+      <p class="hero-sub">
+        1993년생 군필 국공립 교사(무주택 1인 가구 · 연봉 3,500만~4,000만 원) 조건으로 네이버 부동산 · KB부동산 · 직방 · 당근부동산을 교차 검증했습니다.
+        <strong>로컬 저장 사진 13장</strong>과 <strong>실거주 후기 23건+</strong>, 그리고 꼭 알아야 할 금융·생활권 팁까지 한곳에 담았습니다.
+      </p>
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">유일한 2011+ 통과 매물</div>
+          <div class="kpi-value">임은 삼도뷰엔빌W</div>
+          <div class="kpi-note">2015년 · 1.5억 · KB 전세가율 89.02%</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">추천 실제 매물</div>
+          <div class="kpi-value">7개 단지 · 10개 호실</div>
+          <div class="kpi-note">모두 구미 1순위 · KB 일반가 90% 이하</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">구미시 숨은 혜택 2종</div>
+          <div class="kpi-value">이자 120만 + 보증료 40만</div>
+          <div class="kpi-note">버팀목(2.2~2.3%) 중복 · 보증료 100% 환급</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">대경선 사곡역 개통</div>
+          <div class="kpi-value">동대구 35~40분권</div>
+          <div class="kpi-note">출퇴근 19분 / 평시 25분 간격 (보성2 도보 4분)</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="top-nav" aria-label="페이지 섹션 이동">
+    <div class="container top-nav-inner">
+      <a class="nav-pill" href="#complexes">🏠 단지별 사진·후기</a>
+      <a class="nav-pill" href="#compare">📊 10개 매물 비교표</a>
+      <a class="nav-pill" href="#simulator">💰 실질 월 주거비 계산기</a>
+      <a class="nav-pill" href="#teacher-guide">🎓 교사 맞춤 꿀팁</a>
+      <a class="nav-pill" href="#waitlist">🔔 대기 추천 신축 3대장</a>
+      <a class="nav-pill" href="#checklist">✅ 임장·계약 체크리스트</a>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- 1. Complex Cards with Photos & Community Reviews -->
+    <section id="complexes">
+      <div class="sec-head">
+        <h2>🏠 추천 7개 단지(10개 매물) 사진 · 평면도 · 커뮤니티 후기</h2>
+        <p>사진을 클릭하면 크게 볼 수 있습니다. 내부사진이 미등록된 매물은 평면도·단지외관·실매물 참고사진을 함께 제공합니다.</p>
+      </div>
+
+      <div class="filter-bar" role="region" aria-label="단지 필터 및 정렬">
+        <div class="filter-group" id="dong-filters">
+          <span class="filter-label">권역</span>
+          <button type="button" class="chip" data-filter="dong" data-val="all" aria-pressed="true">전체</button>
+          <button type="button" class="chip" data-filter="dong" data-val="임은동" aria-pressed="false">임은동</button>
+          <button type="button" class="chip" data-filter="dong" data-val="사곡동" aria-pressed="false">사곡동</button>
+          <button type="button" class="chip" data-filter="dong" data-val="송정동" aria-pressed="false">송정동</button>
+          <button type="button" class="chip" data-filter="dong" data-val="공단동" aria-pressed="false">공단동</button>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">조건</span>
+          <button type="button" class="chip" id="filter-elev" aria-pressed="false">🛗 엘리베이터 있음만</button>
+          <button type="button" class="chip" id="filter-photo" aria-pressed="false">📷 내부사진 있음만</button>
+        </div>
+        <select class="sort-select" id="complex-sort" aria-label="단지 정렬 기준">
+          <option value="recommend">정렬: 추천·신축순</option>
+          <option value="drive">정렬: 사곡고 가까운순</option>
+          <option value="ratio">정렬: 전세가율 낮은순</option>
+          <option value="cost">정렬: 월 이자 저렴한순</option>
+        </select>
+      </div>
+
+      <div class="complex-list" id="complex-list">
+        
+        <article class="complex-card" id="cpx-4223"
+          data-dong="송정동"
+          data-year="1990"
+          data-elev="0"
+          data-has-interior="0"
+          data-drive="8"
+          data-ratio="61.54"
+          data-cost="8000"
+          data-order="0">
+          <div class="cpx-top">
+            <div>
+              <div class="cpx-title-row">
+                <h3>로얄타운</h3>
+                <span class="badge b-primary">송정동 · 1990년</span>
+                
+                <span class="badge b-danger">⚠️ 승강기 없음(5층)</span>
+                <span class="badge b-warn">공단냄새: 보통(간헐)</span>
+              </div>
+              <div class="cpx-addr">경북 구미시 송정동 40 (송원동로 35) · 350세대 · 대우건설 · 사곡고 자차 <strong>8분 (3.2km)</strong></div>
+            </div>
+            <div class="cpx-rating" title="직방 거주민 리뷰 평점">★ 직방 4.0 / 5.0</div>
+          </div>
+
+          <div class="cpx-body">
+            <div>
+              
+                <div class="gallery-grid">
+                  
+                    <button type="button" class="gallery-item is-first"
+                      data-cpx="4223" data-idx="0"
+                      aria-label="동일 단지(로얄타운 101동) 내부 참고 사진 확대 보기">
+                      <img src="images/art_2669251823_1.jpg" alt="동일 단지(로얄타운 101동) 내부 참고 사진">
+                      <span class="g-tag">참고</span>
+                    </button>
+                  
+                    <button type="button" class="gallery-item "
+                      data-cpx="4223" data-idx="1"
+                      aria-label="동일 단지(로얄타운 101동) 내부 참고 사진 확대 보기">
+                      <img src="images/art_2669251823_2.jpg" alt="동일 단지(로얄타운 101동) 내부 참고 사진">
+                      <span class="g-tag">참고</span>
+                    </button>
+                  
+                    <button type="button" class="gallery-item "
+                      data-cpx="4223" data-idx="2"
+                      aria-label="동일 단지(로얄타운 101동) 내부 참고 사진 확대 보기">
+                      <img src="images/art_2669251823_3.jpg" alt="동일 단지(로얄타운 101동) 내부 참고 사진">
+                      <span class="g-tag">참고</span>
+                    </button>
+                  
+                    <button type="button" class="gallery-item "
+                      data-cpx="4223" data-idx="3"
+                      aria-label="동일 단지(로얄타운 101동) 내부 참고 사진 확대 보기">
+                      <img src="images/art_2669251823_5.jpg" alt="동일 단지(로얄타운 101동) 내부 참고 사진">
+                      <span class="g-tag">참고</span>
+                    </button>
+                  
+                </div>
+                <div class="gallery-note">
+                  총 4장 저장됨 · ※ 해당 매물은 중개사가 내부사진을 미등록하여 외관/평면도/동일 단지 참고사진을 표시합니다. (클릭 시 확대)
+                </div>
+              
+            </div>
+
+            <div>
+              <div class="spec-grid">
+                <div class="spec-box"><span class="spec-k">🚗 주차 환경</span><span class="spec-v">198대 (세대당 0.56대 · 지하주차장 없음)</span></div>
+                <div class="spec-box"><span class="spec-k">🛗 엘리베이터 / 구조</span><span class="spec-v">없음 (5층 저층 · 계단 이동)</span></div>
+                <div class="spec-box"><span class="spec-k">🚉 대경선 사곡역</span><span class="spec-v">자차 약 9분 (동아백화점·시청 앞)</span></div>
+                <div class="spec-box"><span class="spec-k">🌬️ 1공단 악취 체감</span><span class="spec-v">송정동 원도심 위치, 풍향에 따라 간헐적 냄새 영향 가능</span></div>
+              </div>
+
+              
+                <div class="unit-box">
+                  <div class="unit-head">
+                    <span class="unit-name">#7 로얄타운 103동 · 2/5층 · 남향</span>
+                    <span class="unit-price">전세 4,000만 원</span>
+                  </div>
+                  <div class="unit-meta">
+                    전용 40.73㎡(12.3평) / 공급 49.83㎡(15평) · 2/1개 · 월평균 관리비 <strong>4만 7,750원</strong> (여름 4만 7,287원 / 겨울 4만 8,592원)
+                  </div>
+                  <div class="ratio-wrap">
+                    <span>전세가율(KB 일반가 6,500만)</span>
+                    <div class="ratio-bar" aria-hidden="true">
+                      <div class="ratio-fill fill-safe" style="width:61.54%"></div>
+                    </div>
+                    <strong>61.54%</strong>
+                  </div>
+                  <div class="unit-meta" style="margin-bottom:6px">
+                    하위평균가 5,700만 · 최근 매매 4,500만 (26-08-27, 1층) · 대출 3,200만 / 자기자금 800만 / <strong>지원 후 월 0.8만</strong>
+                  </div>
+                  <div class="unit-desc">💬 샤시외전체올리모델링되어깨끗,로얄층2층.보증보험가입가능.안전한전세.</div>
+                  
+                  
+                  
+                  
+                  
+                  <div class="unit-foot">
+                    <span>확인매물 2026. 12. 07. · 입주 즉시입주 협의 가능 · 중개사: 이정희공인중개사사무소 (054-451-0137)</span>
+                    <a class="btn-link" href="https://fin.land.naver.com/articles/2666294198" target="_blank" rel="noopener">네이버 매물 원문 ↗</a>
+                  </div>
+                </div>
+              
+                <div class="unit-box">
+                  <div class="unit-head">
+                    <span class="unit-name">#8 로얄타운 101동 · 5/5층 · 남서향</span>
+                    <span class="unit-price">전세 5,500만 원</span>
+                  </div>
+                  <div class="unit-meta">
+                    전용 50.36㎡(15.2평) / 공급 60.23㎡(18평) · 2/1개 · 월평균 관리비 <strong>5만 9,040원</strong> (여름 5만 8,468원 / 겨울 6만 82원)
+                  </div>
+                  <div class="ratio-wrap">
+                    <span>전세가율(KB 일반가 8,300만)</span>
+                    <div class="ratio-bar" aria-hidden="true">
+                      <div class="ratio-fill fill-safe" style="width:66.27%"></div>
+                    </div>
+                    <strong>66.27%</strong>
+                  </div>
+                  <div class="unit-meta" style="margin-bottom:6px">
+                    하위평균가 7,500만 · 최근 매매 6,000만 (26-11-30, 5층) · 대출 4,400만 / 자기자금 1,100만 / <strong>지원 후 월 1.1만</strong>
+                  </div>
+                  <div class="unit-desc">💬 즉시입주 l 외부샤시포함올수리된깨끗한집</div>
+                  
+                  
+                  
+                  
+                  
+                  <div class="unit-foot">
+                    <span>집주인확인매물 2026. 12. 19. · 입주 즉시입주 · 중개사: 부자공인중개사사무소 (054-451-0137)</span>
+                    <a class="btn-link" href="https://fin.land.naver.com/articles/2669167081" target="_blank" rel="noopener">네이버 매물 원문 ↗</a>
+                  </div>
+                </div>
+              
+            </div>
+          </div>
+
+          <div class="cpx-reviews">
+            <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="로얄타운 후기 탭">
+              <button type="button" role="tab" id="tab-4223-sum" aria-selected="true" focusgroupstart>장단점 요약</button>
+              <button type="button" role="tab" id="tab-4223-zb" aria-selected="false">직방 거주민 리뷰 (1)</button>
+              <button type="button" role="tab" id="tab-4223-dg" aria-selected="false">당근·네이버 후기</button>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-4223-sum" tabindex="0">
+              <div class="panel-inner">
+                <div class="pros-cons">
+                  <div class="pc-box pc-pros">
+                    <h4>👍 실거주 장점</h4>
+                    <ul><li>전세가율 61.54%~66.27%로 최상위 안전성 + 월 관리비 4.7~5.9만 원 초저비용</li><li>103동 2층(4,000만)은 ‘샷시 외 올리모델링·보증보험가입가능·안전한전세’ 명시</li><li>101동 5층(5,500만)은 집주인확인 + 외부샷시 포함 올수리 + KB 일반가 8,300만(kbland 교차 검증 완료)</li></ul>
+                  </div>
+                  <div class="pc-box pc-cons">
+                    <h4>⚠️ 주의·단점</h4>
+                    <ul><li>엘리베이터 없음 (5층은 장보기·택배·이사 시 체력 부담, 103동 2층 추천)</li><li>지하주차장 없음 (세대당 0.56대, 야간 주차 어려움)</li><li>1990년식 노후 방음·분리수거 환경 아쉬움 (내부 올수리 여부 중요)</li></ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-4223-zb" hidden="until-found">
+              <div class="panel-inner">
+                
+                  <div class="quote-list">
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 2013년까지 거주</div>
+                        <div>버스노선도 다양하고 내부시설도 살기 좋은데 주변환경이 쾌적하지는않아 조금ㅊ그렇습니다 그치만 다른곳보다는 살기좋네요 대중교통 이용하기가 편하고 역세권이라 지하철타기도 쉬우며, 자가용보다는 버스를 이용하는 편입니다. 도보로도 아주 가깝습니다.감사합니다 배차간격도 짧아요 청소도 제대로 안되어잇고, 사람들이 드나드지않으니 이거원ㅊ살수가 있어야죠 공원은 많지만 주변 아파트보다 장을 보기 편합니다 경비아저씨께서 청소를 말끔히 해주시니 이토록 편할수가 없네요ㅎㅎㅎㅎ너뮤…</div>
+                      </div>
+                    
+                  </div>
+                  <div class="muted-small" style="margin-top:8px"><a href="https://www.zigbang.com/home/apt/danjis/6935" target="_blank" rel="noopener">직방 단지 페이지에서 전체 리뷰 보기 ↗</a></div>
+                
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-4223-dg" hidden="until-found">
+              <div class="panel-inner">
+                <div class="quote-list">
+                  <div class="quote-item">
+                    <div class="quote-meta">당근부동산 이웃 ‘살아본 후기’ 요약</div>
+                    <div>살아본 후기 4건: “동아백화점·시청 관공서 앞, 산책로·식당 많음” / “지하주차장 없음, 방음·노후화·주차 아쉽”.</div>
+                    <div style="margin-top:6px"><a href="https://realty.daangn.com/complexes/17375843?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D" target="_blank" rel="noopener">당근부동산 원문 보기 ↗</a></div>
+                  </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="complex-card" id="cpx-4232"
+          data-dong="송정동"
+          data-year="1988"
+          data-elev="0"
+          data-has-interior="0"
+          data-drive="5"
+          data-ratio="61.29"
+          data-cost="38000"
+          data-order="1">
+          <div class="cpx-top">
+            <div>
+              <div class="cpx-title-row">
+                <h3>우방1차</h3>
+                <span class="badge b-primary">송정동 · 1988년</span>
+                
+                <span class="badge b-danger">⚠️ 승강기 없음(5층)</span>
+                <span class="badge b-warn">공단냄새: 보통(간헐)</span>
+              </div>
+              <div class="cpx-addr">경북 구미시 송정동 455-1 · 580세대 · 우방건설(주) · 사곡고 자차 <strong>5분 (2.6km)</strong></div>
+            </div>
+            <div class="cpx-rating" title="직방 거주민 리뷰 평점">★ 직방 4.0 / 5.0</div>
+          </div>
+
+          <div class="cpx-body">
+            <div>
+              
+                <div class="gallery-empty">
+                  현재 네이버·직방·당근에 등록된 실사진이 없습니다.<br>네이버 부동산 원문 링크에서 최신 등록 여부를 확인하세요.
+                </div>
+              
+            </div>
+
+            <div>
+              <div class="spec-grid">
+                <div class="spec-box"><span class="spec-k">🚗 주차 환경</span><span class="spec-v">207대 (세대당 0.35~0.36대 · 지상 위주)</span></div>
+                <div class="spec-box"><span class="spec-k">🛗 엘리베이터 / 구조</span><span class="spec-v">없음 (5층 저층 · 계단 이동)</span></div>
+                <div class="spec-box"><span class="spec-k">🚉 대경선 사곡역</span><span class="spec-v">자차 약 7분 (구미IC 차로 4분)</span></div>
+                <div class="spec-box"><span class="spec-k">🌬️ 1공단 악취 체감</span><span class="spec-v">기차 소음과 간헐적 공단 방향 바람에 따른 냄새 후기 참고</span></div>
+              </div>
+
+              
+                <div class="unit-box">
+                  <div class="unit-head">
+                    <span class="unit-name">#9 우방1차 1동 · 5/5층 · 남향</span>
+                    <span class="unit-price">전세 9,500만 원</span>
+                  </div>
+                  <div class="unit-meta">
+                    전용 78.18㎡(23.6평) / 공급 91.12㎡(28평) · 3/1개 · 월평균 관리비 <strong>7만 6,387원</strong> (여름 7만 8,869원 / 겨울 7만 7,856원)
+                  </div>
+                  <div class="ratio-wrap">
+                    <span>전세가율(KB 일반가 1억 5,500만)</span>
+                    <div class="ratio-bar" aria-hidden="true">
+                      <div class="ratio-fill fill-safe" style="width:61.29%"></div>
+                    </div>
+                    <strong>61.29%</strong>
+                  </div>
+                  <div class="unit-meta" style="margin-bottom:6px">
+                    하위평균가 1억 4,500만 · 최근 매매 1억 5,450만 (26-08-31, 1층) · 대출 7,600만 / 자기자금 1,900만 / <strong>지원 후 월 4.6만</strong>
+                  </div>
+                  <div class="unit-desc">💬 깨끗함 대출없음 도배장판해드림 등록 2026. 12. 01.</div>
+                  
+                  
+                  
+                  
+                  <div class="unit-warn">✅ 네이버 상세에 <strong>융자금 없음</strong> 공식 표기 · 단, 5층 계단·여름 더위·주차 0.35대 확인!</div>
+                  <div class="unit-foot">
+                    <span>일반 등록 매물 · 입주 2027년 01월 09일 협의 가능 · 중개사: 금나무공인중개사사무소 (054-455-3860)</span>
+                    <a class="btn-link" href="https://fin.land.naver.com/articles/2665219878" target="_blank" rel="noopener">네이버 매물 원문 ↗</a>
+                  </div>
+                </div>
+              
+                <div class="unit-box">
+                  <div class="unit-head">
+                    <span class="unit-name">#10 우방1차 6동 · 3/5층 · 남향</span>
+                    <span class="unit-price">전세 9,000만 원</span>
+                  </div>
+                  <div class="unit-meta">
+                    전용 66.01㎡(20.0평) / 공급 78.43㎡(24평) · 3/1개 · 월평균 관리비 <strong>6만 4,496원</strong> (여름 6만 6,592원 / 겨울 6만 5,737원)
+                  </div>
+                  <div class="ratio-wrap">
+                    <span>전세가율(KB 일반가 1억 2,000만)</span>
+                    <div class="ratio-bar" aria-hidden="true">
+                      <div class="ratio-fill fill-safe" style="width:75%"></div>
+                    </div>
+                    <strong>75.00%</strong>
+                  </div>
+                  <div class="unit-meta" style="margin-bottom:6px">
+                    하위평균가 1억 1,000만 · 최근 매매 9,000만 (26-10-16, 4층) · 대출 7,200만 / 자기자금 1,800만 / <strong>지원 후 월 3.8만</strong>
+                  </div>
+                  <div class="unit-desc">💬 샤시교체,한샘씽크대,욕실교체,내부 올수리함 ,앞동,로얄층,일조권좋음</div>
+                  
+                  
+                  
+                  
+                  
+                  <div class="unit-foot">
+                    <span>집주인확인매물 2026. 12. 22. · 입주 2026년 12월 29일 · 중개사: 신길공인중개사사무소 (054-455-3860)</span>
+                    <a class="btn-link" href="https://fin.land.naver.com/articles/2669667720" target="_blank" rel="noopener">네이버 매물 원문 ↗</a>
+                  </div>
+                </div>
+              
+            </div>
+          </div>
+
+          <div class="cpx-reviews">
+            <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="우방1차 후기 탭">
+              <button type="button" role="tab" id="tab-4232-sum" aria-selected="true" focusgroupstart>장단점 요약</button>
+              <button type="button" role="tab" id="tab-4232-zb" aria-selected="false">직방 거주민 리뷰 (5)</button>
+              <button type="button" role="tab" id="tab-4232-dg" aria-selected="false">당근·네이버 후기</button>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-4232-sum" tabindex="0">
+              <div class="panel-inner">
+                <div class="pros-cons">
+                  <div class="pc-box pc-pros">
+                    <h4>👍 실거주 장점</h4>
+                    <ul><li>전세가율 61.29%(1동)~75.00%(6동) 매우 안전, 사곡고 자차 5분(2.6km)</li><li>1동 5층(9,500만)은 네이버 상세 필드 융자금 ‘없음’ 명시 + 도배·장판 제공</li><li>6동 3층(9,000만)은 집주인확인 + 샷시·한샘싱크대·욕실 올수리, 동아백화점 도보 5분</li></ul>
+                  </div>
+                  <div class="pc-box pc-cons">
+                    <h4>⚠️ 주의·단점</h4>
+                    <ul><li>엘리베이터 없음 (특히 1동 5층은 계단 5층·여름 더위 필수 체크)</li><li>세대당 주차 0.35대(매우 부족) — 자차 출퇴근 교사라면 실제 퇴근 시간대 주차 확인 필수!</li><li>1988년식 재건축 관심 있으나 아직 초기 논의 단계 (단기 전세 거주엔 큰 무리 없음)</li></ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-4232-zb" hidden="until-found">
+              <div class="panel-inner">
+                
+                  <div class="quote-list">
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>일단 가까이에 관공서들이 다 있어서 편리하고 가족끼리 외식하기에도 가까운거리에 음식점들이 많고 교통,주변환경들이 너무 편리하고 편의성이 좋다 이러한점을 통틀어서 추천한다 일단 거리상으로 5분이내에 버스정류장이 있어 교통이 편리하고 자가용이용에도 그렇게 불편한점은없다 일단 아파트 단지안에 편의점이있어 편리하고 5분이내에 중형마트가 있어서 정말 편리하고 정육점부터 시작하여 주변에 끼니를 해결할수있는곳이 많이 충분함 택배같은경우 관리가 잘되는것같아 정말 편하고 …</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>가까이 관공서가자리해있어 편리하고 안전한느낌이들고 공장하나없기에 공기도 나쁘지않다,오랫동아살아온집이라정이든것도있지만 송정동으로이사를온다면 오라고추천하고싶을만큼 좋은곳이다, 높지도 내리막도아닌곳에위치하고있고,조금만걸어가면 여러가지편의시살도앖는거없이다있는곳이기에 별다섯개@ 단지안하고 단지바로앞도로는 좁지만, 백미터도안가서 바로 큰사거리를끼고잇어서 불편하지않고,그사거리에 버스정류장도있기때문에 자가용이없아도 출퇴근이편하고좋다, 오부도안걸리는거리에 ic도있어서구미안…</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>집 주변에 편의시설이 가깝고 많아서 편하고 교통도 좋은 편이다 집 주변에 버스정류장이 많고 택시가 잘 다닌다 배차간격도 짧다 집 앞에 4거리가 있어서 다니기에 편하다 아파트 내에 편의점 있고 백화점 대형마트 5분 거리, 집 근처에 공원 시민운동장 산책로 다 있음 택배보관이 좋다 낯선 사람은 많이 다니는 거 같아서 가끔 무섭긴 하다. 5층이라 매우 덥다 에어컨은 필수다 꼭대기층이라 층간소음은 없다</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 2016년까지 거주</div>
+                        <div>소형마트 편의점 백화점 주변에 있어 생활에 편리하고 교통도 좋은 편이다 걸어서 5분 내 버스정류장 4개가 있고 아파트를 빠져나가자마자 큰 도로가 나와 차가 밀리지 않는다 차를 타고 4분 거리에 구미톨게이트가 있어 시외로 나가기에도 편리하다 동아백화점 문화예술회관 시민운동장 15분 이내 거리 소형마트도 주위에 2개가 있고 단지 내에 편의점도 있다 택배도 잘 관리하고 매주 계단 청소도 하는 거 같다 경비아저씨들 친절하시다 여름에 해가 조금 길게 들어와서 조금 …</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 2014년까지 거주</div>
+                        <div>교통뿐만 아니라 주변여건 좋음 기차소음만 빼고 만족. 출퇴근 교통 원활하고 초등학교와 중학교 도보 통학 가능하고 문화 예술회관과 백화점 인접으로 주거환경이 좋은 편임. 고속도로 톨게이트 가깝고 버스가 바로 단지 앞에 다니고 출퇴근 시 교통 원활함. 배차간격은 10분 단위로 있고 은행과 백화점 문화예술회관 시청 경찰서 등 도보로 가능함 백화점 도보 5분 거리 주변 마트 1분 거리 우리은행과 문화예술회관 인접 계단식 4충 건물이라 운동이 됨. 엘리베이터가 없어…</div>
+                      </div>
+                    
+                  </div>
+                  <div class="muted-small" style="margin-top:8px"><a href="https://www.zigbang.com/home/apt/danjis/2224" target="_blank" rel="noopener">직방 단지 페이지에서 전체 리뷰 보기 ↗</a></div>
+                
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-4232-dg" hidden="until-found">
+              <div class="panel-inner">
+                <div class="quote-list">
+                  <div class="quote-item">
+                    <div class="quote-meta">당근부동산 이웃 ‘살아본 후기’ 요약</div>
+                    <div>직방 평점 4.0(리뷰 5건): “구미IC 4분·동아백화점 도보 5분·교통 최고, 5층은 층간소음 없음” / “5층 여름 매우 더움, 주차 협소, 기차 소음”.</div>
+                    <div style="margin-top:6px"><a href="https://realty.daangn.com/complexes/17375880?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D" target="_blank" rel="noopener">당근부동산 원문 보기 ↗</a></div>
+                  </div>
+                  
+                    <div class="quote-item">
+                      <div class="quote-meta">네이버 부동산 단지 토론</div>
+                      <div>토론글: “재개발 안전진단 받았나요” (2년 전, 댓글 0 — 공식 정비구역 지정 전 초기 단계)</div>
+                    </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="complex-card" id="cpx-4236"
+          data-dong="송정동"
+          data-year="1996"
+          data-elev="1"
+          data-has-interior="0"
+          data-drive="6"
+          data-ratio="82.35"
+          data-cost="14000"
+          data-order="2">
+          <div class="cpx-top">
+            <div>
+              <div class="cpx-title-row">
+                <h3>한솔</h3>
+                <span class="badge b-primary">송정동 · 1996년</span>
+                
+                <span class="badge b-gray">🛗 승강기 있음</span>
+                <span class="badge b-warn">공단냄새: 보통(간헐)</span>
+              </div>
+              <div class="cpx-addr">경북 구미시 송정동 38 (박정희로 545) · 300세대 · 신림종합건설 · 사곡고 자차 <strong>6분 (3.5km)</strong></div>
+            </div>
+            <div class="cpx-rating" title="직방 거주민 리뷰 평점">★ 직방 4.7 / 5.0</div>
+          </div>
+
+          <div class="cpx-body">
+            <div>
+              
+                <div class="gallery-empty">
+                  현재 네이버·직방·당근에 등록된 실사진이 없습니다.<br>네이버 부동산 원문 링크에서 최신 등록 여부를 확인하세요.
+                </div>
+              
+            </div>
+
+            <div>
+              <div class="spec-grid">
+                <div class="spec-box"><span class="spec-k">🚗 주차 환경</span><span class="spec-v">194대 (세대당 0.65대 · 최근 주차장 정비)</span></div>
+                <div class="spec-box"><span class="spec-k">🛗 엘리베이터 / 구조</span><span class="spec-v">있음 (15층 계단식)</span></div>
+                <div class="spec-box"><span class="spec-k">🚉 대경선 사곡역</span><span class="spec-v">자차 약 7~8분 (구미역·터미널 인접)</span></div>
+                <div class="spec-box"><span class="spec-k">🌬️ 1공단 악취 체감</span><span class="spec-v">복개천·시청 인근으로 바람 방향에 따라 간헐적으로 공단 냄새 체감 후기</span></div>
+              </div>
+
+              
+                <div class="unit-box">
+                  <div class="unit-head">
+                    <span class="unit-name">#4 한솔 101동 · 저/15층 · 남향</span>
+                    <span class="unit-price">전세 7,000만 원</span>
+                  </div>
+                  <div class="unit-meta">
+                    전용 59.94㎡(18.1평) / 공급 76.75㎡(23평) · 3/1개 · 월평균 관리비 <strong>9만 5,056원</strong> (여름 9만 5,514원 / 겨울 9만 4,115원)
+                  </div>
+                  <div class="ratio-wrap">
+                    <span>전세가율(KB 일반가 8,500만)</span>
+                    <div class="ratio-bar" aria-hidden="true">
+                      <div class="ratio-fill fill-safe" style="width:82.35%"></div>
+                    </div>
+                    <strong>82.35%</strong>
+                  </div>
+                  <div class="unit-meta" style="margin-bottom:6px">
+                    하위평균가 7,250만 · 최근 매매 8,050만 (26-12-08, 7층) · 대출 5,600만 / 자기자금 1,400만 / <strong>지원 후 월 1.4만</strong>
+                  </div>
+                  <div class="unit-desc">💬 남향 조망권나옴, 로얄층, 입주협의 등록 2026. 12. 16.</div>
+                  
+                  
+                  <div class="unit-warn">⚠️ 설명엔 '로얄층'이나 표기는 <strong>저층</strong> · 한국부동산원(7,650만) 대비 91.5% → 실제 층수 및 KB시세 적용 여부 확인!</div>
+                  
+                  
+                  <div class="unit-foot">
+                    <span>일반 등록 매물 · 입주 2027년 01월 17일 협의 가능 · 중개사: 우미린센트럴부동산중개법인주식회사 (054-451-4756)</span>
+                    <a class="btn-link" href="https://fin.land.naver.com/articles/2668383942" target="_blank" rel="noopener">네이버 매물 원문 ↗</a>
+                  </div>
+                </div>
+              
+            </div>
+          </div>
+
+          <div class="cpx-reviews">
+            <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="한솔 후기 탭">
+              <button type="button" role="tab" id="tab-4236-sum" aria-selected="true" focusgroupstart>장단점 요약</button>
+              <button type="button" role="tab" id="tab-4236-zb" aria-selected="false">직방 거주민 리뷰 (3)</button>
+              <button type="button" role="tab" id="tab-4236-dg" aria-selected="false">당근·네이버 후기</button>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-4236-sum" tabindex="0">
+              <div class="panel-inner">
+                <div class="pros-cons">
+                  <div class="pc-box pc-pros">
+                    <h4>👍 실거주 장점</h4>
+                    <ul><li>직방 거주민 평점 최고(4.7/5.0) — 시청·경찰서·차병원·구미역·터미널·마트 올인원</li><li>왕복 4차로 진입 편리, 최근 주차장 공사 정비 완료, 월 평균 관리비 약 9.5만 원</li><li>구미시 이자지원 반영 시 예상 월 이자 약 1.4만 원 수준</li></ul>
+                  </div>
+                  <div class="pc-box pc-cons">
+                    <h4>⚠️ 주의·단점</h4>
+                    <ul><li>경부선 철길 인접으로 기차 소음 있음 (예민하면 창문 열고 확인 필수)</li><li>한국부동산원 시세(7,650만) 대비 91.5% — KB시세(8,500만=82.35%) 적용 여부 확인</li><li>매물 표기는 ‘저층’이나 설명엔 ‘로얄층’ — 정확한 층수·1층 여부(하위평균가) 확인</li></ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-4236-zb" hidden="until-found">
+              <div class="panel-inner">
+                
+                  <div class="quote-list">
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>주변환경은 구미에서 손꼽 힐 만하다고 봅니다. 구미역,차병원,우체국,시청,경찰서,은행,증권사,시민운동장,대형마트,고속도로ic,금오산....등등 주변에 다 끼고 있어요 버스승강장은 3~5분거리에 있으며 버스가 많이다녀요. 시청후문과 철길 건너 강남병원 쪽 버스정류장이 있습니다. 출퇴근 차도 막히지 않아요 왕복 4차로에  아파트 진입로가 있어서 아파트 진입이 정말 좋아요 이마트.롯데마트.홈플러스 3사가 자가용 5분거리에 위치하고있으며  고속도로IC도 5분안에 …</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 2016년까지 거주</div>
+                        <div>인근에 모든편의시설 교통시설 다 갖춤 기차소리 예민하지 않으면 최상조건임 구미시청 뒤라서 모든버스가 다 있음 구미 전지역 20분내로 다님 IC인근 마트인근 구미역인근 시내인근 편리함 단지내 상가이용편리 94년도 아파트라 보통 기차길 북쪽이라 소음이 있음 평수가 넓게 잘빠지고 가성비 굿 남항에 금오산뷰 기차소리 이외 모두 좋음</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>집앞 작은마트.미용실.세탁소.치킨집.시청.동사무소 등등 너무 좋아용! 도보 약5분거리에 시청후문에 버스 정류장도 있고 출.퇴근 시간은 어디곳이나 다 차가막히니 불편함점은 없어용 근처처에 시청.동사무소.소방서.아파트 관리해주시는 경비아저씨분들이 꽃도 심어주셔서 봄.가을 되면 알록달록 아파트도 이쁘고 유흥가가 없어서 아이들과 함께 살기 너무좋아용 아파트 흡연구역도 따로있어 아이들 보기에도 좋고 무인 택배실에 카메라도 달려있고 봄.가을엔 단지에 꽃들을 심어 놓으…</div>
+                      </div>
+                    
+                  </div>
+                  <div class="muted-small" style="margin-top:8px"><a href="https://www.zigbang.com/home/apt/danjis/9429" target="_blank" rel="noopener">직방 단지 페이지에서 전체 리뷰 보기 ↗</a></div>
+                
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-4236-dg" hidden="until-found">
+              <div class="panel-inner">
+                <div class="quote-list">
+                  <div class="quote-item">
+                    <div class="quote-meta">당근부동산 이웃 ‘살아본 후기’ 요약</div>
+                    <div>살아본 후기 12건: “주차장 공사 후 깔끔, 구미역·터미널·복개천 가깝고 치안 양호” / “기차 소리 다소 들림(적응 시 무난), 약간의 층간소음”.</div>
+                    <div style="margin-top:6px"><a href="https://realty.daangn.com/complexes/17375964?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D" target="_blank" rel="noopener">당근부동산 원문 보기 ↗</a></div>
+                  </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="complex-card" id="cpx-15551"
+          data-dong="공단동"
+          data-year="1993"
+          data-elev="1"
+          data-has-interior="0"
+          data-drive="9"
+          data-ratio="81.4"
+          data-cost="7000"
+          data-order="3">
+          <div class="cpx-top">
+            <div>
+              <div class="cpx-title-row">
+                <h3>행복</h3>
+                <span class="badge b-primary">공단동 · 1993년</span>
+                
+                <span class="badge b-gray">🛗 승강기 있음</span>
+                <span class="badge b-danger">공단냄새: 높음(주의)</span>
+              </div>
+              <div class="cpx-addr">경북 구미시 공단동 114-4 (수출대로3길 68-27) · 279세대 · 미광주택 · 사곡고 자차 <strong>9분 (4.3km)</strong></div>
+            </div>
+            <div class="cpx-rating" title="직방 거주민 리뷰 평점">★ 직방 3.7 / 5.0</div>
+          </div>
+
+          <div class="cpx-body">
+            <div>
+              
+                <div class="gallery-grid">
+                  
+                    <button type="button" class="gallery-item is-first"
+                      data-cpx="15551" data-idx="0"
+                      aria-label="행복 단지 외관 확대 보기">
+                      <img src="images/cpx_15551_1.jpg" alt="행복 단지 외관">
+                      <span class="g-tag">외관</span>
+                    </button>
+                  
+                </div>
+                <div class="gallery-note">
+                  총 1장 저장됨 · ※ 해당 매물은 중개사가 내부사진을 미등록하여 외관/평면도/동일 단지 참고사진을 표시합니다. (클릭 시 확대)
+                </div>
+              
+            </div>
+
+            <div>
+              <div class="spec-grid">
+                <div class="spec-box"><span class="spec-k">🚗 주차 환경</span><span class="spec-v">230대 (세대당 0.82대)</span></div>
+                <div class="spec-box"><span class="spec-k">🛗 엘리베이터 / 구조</span><span class="spec-v">있음 (15층 · 넓은 편)</span></div>
+                <div class="spec-box"><span class="spec-k">🚉 대경선 사곡역</span><span class="spec-v">자차 약 10분</span></div>
+                <div class="spec-box"><span class="spec-k">🌬️ 1공단 악취 체감</span><span class="spec-v">1공단 바로 인접 공단동 위치로 악취 민감자는 반드시 환기 시 냄새 확인 권장</span></div>
+              </div>
+
+              
+                <div class="unit-box">
+                  <div class="unit-head">
+                    <span class="unit-name">#6 행복 101동 · 6/15층 · 동향</span>
+                    <span class="unit-price">전세 3,500만 원</span>
+                  </div>
+                  <div class="unit-meta">
+                    전용 49.55㎡(15.0평) / 공급 66.69㎡(20평) · 2/1개 · 월평균 관리비 <strong>7만 8,309원</strong> (여름 7만 6,726원 / 겨울 8만 3,950원)
+                  </div>
+                  <div class="ratio-wrap">
+                    <span>전세가율(KB 일반가 4,300만)</span>
+                    <div class="ratio-bar" aria-hidden="true">
+                      <div class="ratio-fill fill-safe" style="width:81.4%"></div>
+                    </div>
+                    <strong>81.40%</strong>
+                  </div>
+                  <div class="unit-meta" style="margin-bottom:6px">
+                    하위평균가 2,800만 · 최근 매매 2,800만 (26-08-29, 5층) · 대출 2,800만 / 자기자금 700만 / <strong>지원 후 월 0.7만</strong>
+                  </div>
+                  <div class="unit-desc">💬 전세권1순위보장,집상태좋음</div>
+                  
+                  
+                  
+                  <div class="unit-warn">⚠️ 최근 5층 매매 실거래(2,800만)가 전세가(3,500만)보다 낮음 → 역전세·공시가 기준 주의, HUG 가입 가능 여부 사전 확정 필수!</div>
+                  
+                  <div class="unit-foot">
+                    <span>집주인확인매물 2026. 12. 24. · 입주 즉시입주 · 중개사: 경희공인중개사사무소 (054-464-3555)</span>
+                    <a class="btn-link" href="https://fin.land.naver.com/articles/2670081061" target="_blank" rel="noopener">네이버 매물 원문 ↗</a>
+                  </div>
+                </div>
+              
+            </div>
+          </div>
+
+          <div class="cpx-reviews">
+            <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="행복 후기 탭">
+              <button type="button" role="tab" id="tab-15551-sum" aria-selected="true" focusgroupstart>장단점 요약</button>
+              <button type="button" role="tab" id="tab-15551-zb" aria-selected="false">직방 거주민 리뷰 (3)</button>
+              <button type="button" role="tab" id="tab-15551-dg" aria-selected="false">당근·네이버 후기</button>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-15551-sum" tabindex="0">
+              <div class="panel-inner">
+                <div class="pros-cons">
+                  <div class="pc-box pc-pros">
+                    <h4>👍 실거주 장점</h4>
+                    <ul><li>최저 보증금 3,500만(자기자금 700만), 지원 후 월 이자 약 0.7만 원</li><li>집주인확인(26.12.24) + ‘전세권 1순위 보장’ 명시, 단지 내 편의점·넓은 승강기</li><li>비산초 인접·경비실 관리 양호, 월 관리비 약 7.8만 원</li></ul>
+                  </div>
+                  <div class="pc-box pc-cons">
+                    <h4>⚠️ 주의·단점</h4>
+                    <ul><li>최근 5층 매매 실거래(2,800만, 26.08.29)가 전세가(3,500만)보다 낮음 → 역전세 주의!</li><li>옆집 생활소음·환기(냄새 배출) 아쉽다는 후기 및 공단동 악취 영향권</li><li>같은 단지 중층(4,800만)은 전세가율 111.6%로 탈락 — 반드시 6층 3,500만 매물만 검토</li></ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-15551-zb" hidden="until-found">
+              <div class="panel-inner">
+                
+                  <div class="quote-list">
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>오래된 아파트지만 말했듯 관리가 잘 되어 있고 생활 편의시설도 가까워 살기 괜찮습니다. 조용한 분위기에 큰 불편함이 없어 전반적으로 무난해서 추천할 만합니다. 대중교통 이용 시 도보로 이동 가능한 거리에 정류장이 있어 접근성이 좋습니다. 전반적으로 이동에 큰 불편함은 없고 일상생활하기에 무난한 교통 여건입니다. 아파트 바로 앞에 편의점이 있어 이용하기 편하고, 도보 3~5분 거리에는 동네 마트들이 모여 있어 장보기도 수월한 편입니다. 롯데마트도 천천히 걸으…</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>근처에 가게와,편리시설, 문화시설들이 정말 가까이 있고 몇걸음만 걸으면 있어서 정말 편하고 집도 넓고 깨끗하고 교통편도 정말 잘 되어 있는 편이어서 학교갈때 걱정은 하지 않아 정말 편리해서 추천한다 버스는 걸어서 한 3분?5분 정도면 갈수있고 택시정류장도 근처에 있어서 교통은 편리한거 같고 구미역은 조금 멀리있어 버스를 이용해야 한다. 바로 앞에 중형 마트가 있고 왼쪽 골목에는 미용실,빵집3개,정육점도 있고 중형마트 가기 전에 편의점도 있고 뒷쪽에는 카페와…</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>가까이에 마트 학교 교통이 편리해서 살기 좋으나 평수가 작고 오래된 아파트인지라 아이들 있는 부부들이 오래 살기에는 좀 그런 거 같다 어르신들이나 신혼부부가 살기에는 딱 인듯하다 관리도 잘되고 아파트 안에 행사도 가끔씩 잘 이뤄지고 평수만 넓게 더 잘 나왔으면 계속 살고 싶다 시내로 나가는 버스들이 거의 대부분 거쳐가는 곳이라 버스 타는 대중교통 이용이 편해요 시외버스 거점도 근처 있어 어떤 동네든 갈 수 있는 편의가 좋아요 공단지역이긴 하지만 대형마트가 …</div>
+                      </div>
+                    
+                  </div>
+                  <div class="muted-small" style="margin-top:8px"><a href="https://www.zigbang.com/home/apt/danjis/9288" target="_blank" rel="noopener">직방 단지 페이지에서 전체 리뷰 보기 ↗</a></div>
+                
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-15551-dg" hidden="until-found">
+              <div class="panel-inner">
+                <div class="quote-list">
+                  <div class="quote-item">
+                    <div class="quote-meta">당근부동산 이웃 ‘살아본 후기’ 요약</div>
+                    <div>살아본 후기 6건: “오래됐지만 조용·청결 관리 잘 됨, 엘리베이터 넓고 단지 내 편의점 편리” / “옆집 소리 들림, 환기 다소 아쉽”.</div>
+                    <div style="margin-top:6px"><a href="https://realty.daangn.com/complexes/17370731?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D" target="_blank" rel="noopener">당근부동산 원문 보기 ↗</a></div>
+                  </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="complex-card" id="cpx-15573"
+          data-dong="사곡동"
+          data-year="2001"
+          data-elev="1"
+          data-has-interior="1"
+          data-drive="3"
+          data-ratio="83.33"
+          data-cost="53333"
+          data-order="4">
+          <div class="cpx-top">
+            <div>
+              <div class="cpx-title-row">
+                <h3>보성황실타운2차</h3>
+                <span class="badge b-primary">사곡동 · 2001년</span>
+                
+                <span class="badge b-gray">🛗 승강기 있음</span>
+                <span class="badge b-warn">공단냄새: 보통(간헐)</span>
+              </div>
+              <div class="cpx-addr">경북 구미시 사곡동 656-9 (상사동로28길 11) · 581세대 · (주)보성 · 사곡고 자차 <strong>3분 (1.3km)</strong></div>
+            </div>
+            <div class="cpx-rating" style="background:#f1f5f9;border-color:#cbd5e1;color:#475569">당근 살아본 후기 연동</div>
+          </div>
+
+          <div class="cpx-body">
+            <div>
+              
+                <div class="gallery-grid">
+                  
+                    <button type="button" class="gallery-item is-first"
+                      data-cpx="15573" data-idx="0"
+                      aria-label="보성황실타운2차 단지 외관 확대 보기">
+                      <img src="images/cpx_15573_2.jpg" alt="보성황실타운2차 단지 외관">
+                      <span class="g-tag">외관</span>
+                    </button>
+                  
+                    <button type="button" class="gallery-item "
+                      data-cpx="15573" data-idx="1"
+                      aria-label="보성황실타운2차 실매물 참고 사진 (당근부동산) 확대 보기">
+                      <img src="images/dg_boseong2.webp" alt="보성황실타운2차 실매물 참고 사진 (당근부동산)">
+                      <span class="g-tag">외관/참고</span>
+                    </button>
+                  
+                    <button type="button" class="gallery-item "
+                      data-cpx="15573" data-idx="2"
+                      aria-label="매물 내부 사진 확대 보기">
+                      <img src="images/art_2669507137_1.jpg" alt="매물 내부 사진">
+                      <span class="g-tag">내부</span>
+                    </button>
+                  
+                    <button type="button" class="gallery-item "
+                      data-cpx="15573" data-idx="3"
+                      aria-label="매물 내부 사진 확대 보기">
+                      <img src="images/art_2669507137_2.jpg" alt="매물 내부 사진">
+                      <span class="g-tag">내부</span>
+                    </button>
+                  
+                    <button type="button" class="gallery-item "
+                      data-cpx="15573" data-idx="4"
+                      aria-label="매물 내부 사진 확대 보기">
+                      <img src="images/art_2669507137_3.jpg" alt="매물 내부 사진">
+                      <span class="g-tag">내부</span>
+                    </button>
+                  
+                </div>
+                <div class="gallery-note">
+                  총 5장 저장됨 (클릭 시 확대)
+                </div>
+              
+            </div>
+
+            <div>
+              <div class="spec-grid">
+                <div class="spec-box"><span class="spec-k">🚗 주차 환경</span><span class="spec-v">589대 (세대당 1.01대 · 지하2~4층, 실외 이동)</span></div>
+                <div class="spec-box"><span class="spec-k">🛗 엘리베이터 / 구조</span><span class="spec-v">있음 (16~18층 계단식)</span></div>
+                <div class="spec-box"><span class="spec-k">🚉 대경선 사곡역</span><span class="spec-v">대경선 사곡역 도보 4분 (최고 역세권)</span></div>
+                <div class="spec-box"><span class="spec-k">🌬️ 1공단 악취 체감</span><span class="spec-v">1공단·광평천 인근 벨트라 풍향·기압에 따라 간헐적 냄새 민원 이력 있음</span></div>
+              </div>
+
+              
+                <div class="unit-box">
+                  <div class="unit-head">
+                    <span class="unit-name">#2 보성황실타운2차 102동 · 4/18층 · 남향</span>
+                    <span class="unit-price">전세 1억원</span>
+                  </div>
+                  <div class="unit-meta">
+                    전용 59.98㎡(18.1평) / 공급 78.73㎡(24평) · 3/1개 · 월평균 관리비 <strong>11만 8,773원</strong> (여름 12만 7,868원 / 겨울 11만 7,558원)
+                  </div>
+                  <div class="ratio-wrap">
+                    <span>전세가율(KB 일반가 1억 2,000만)</span>
+                    <div class="ratio-bar" aria-hidden="true">
+                      <div class="ratio-fill fill-safe" style="width:83.33%"></div>
+                    </div>
+                    <strong>83.33%</strong>
+                  </div>
+                  <div class="unit-meta" style="margin-bottom:6px">
+                    하위평균가 9,500만 · 최근 매매 1억 3,000만 (26-12-10, 6층) · 대출 8,000만 / 자기자금 2,000만 / <strong>지원 후 월 5.3만</strong>
+                  </div>
+                  <div class="unit-desc">💬 일부수리되어집상태양호,중간라인,보증보험가입가능,즉시입주가능</div>
+                  
+                  
+                  
+                  
+                  
+                  <div class="unit-foot">
+                    <span>집주인확인매물 2026. 12. 10. · 입주 즉시입주 협의 가능 · 중개사: 화성공인중개사사무소 (054-464-3801)</span>
+                    <a class="btn-link" href="https://fin.land.naver.com/articles/2667087258" target="_blank" rel="noopener">네이버 매물 원문 ↗</a>
+                  </div>
+                </div>
+              
+                <div class="unit-box">
+                  <div class="unit-head">
+                    <span class="unit-name">#3 보성황실타운2차 106동 · 1/16층 · 남향</span>
+                    <span class="unit-price">전세 1억 3,500만 원</span>
+                  </div>
+                  <div class="unit-meta">
+                    전용 84.97㎡(25.7평) / 공급 107.97㎡(33평) · 3/2개 · 월평균 관리비 <strong>16만 8,268원</strong> (여름 18만 1,154원 / 겨울 16만 6,547원)
+                  </div>
+                  <div class="ratio-wrap">
+                    <span>전세가율(KB 일반가 1억 6,000만)</span>
+                    <div class="ratio-bar" aria-hidden="true">
+                      <div class="ratio-fill fill-safe" style="width:84.38%"></div>
+                    </div>
+                    <strong>84.38%</strong>
+                  </div>
+                  <div class="unit-meta" style="margin-bottom:6px">
+                    하위평균가 1억 5,000만 · 최근 매매 1억 2,000만 (26-12-12, 3층) · 대출 1억 800만 / 자기자금 2,700만 / <strong>지원 후 월 10.7만</strong>
+                  </div>
+                  <div class="unit-desc">💬 1층이어도 일조권좋음,화장실씽크대수리,집상태께끗층간소음걱정없는1층즉시입주</div>
+                  
+                  <div class="unit-warn">⚠️ 1층(최저층)은 HUG 심사 시 KB 하위평균가(1억 5,000만)×90% = <strong>1억 3,500만 원</strong> 적용! 최근 매매 실거래 1.2억(3층) 감안 시 보증보험 사전 승인 필수!</div>
+                  
+                  
+                  
+                  <div class="unit-foot">
+                    <span>집주인확인매물 2026. 12. 21. · 입주 즉시입주 · 중개사: 은하수공인중개사사무소 (054-464-3801)</span>
+                    <a class="btn-link" href="https://fin.land.naver.com/articles/2669507137" target="_blank" rel="noopener">네이버 매물 원문 ↗</a>
+                  </div>
+                </div>
+              
+            </div>
+          </div>
+
+          <div class="cpx-reviews">
+            <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="보성황실타운2차 후기 탭">
+              <button type="button" role="tab" id="tab-15573-sum" aria-selected="true" focusgroupstart>장단점 요약</button>
+              <button type="button" role="tab" id="tab-15573-zb" aria-selected="false">직방 거주민 리뷰 (0)</button>
+              <button type="button" role="tab" id="tab-15573-dg" aria-selected="false">당근·네이버 후기</button>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-15573-sum" tabindex="0">
+              <div class="panel-inner">
+                <div class="pros-cons">
+                  <div class="pc-box pc-pros">
+                    <h4>👍 실거주 장점</h4>
+                    <ul><li>사곡고까지 자차 단 3분(1.3km) + 대경선 사곡역 도보 4분(동대구 약 35~40분)</li><li>정남향·넓은 동간 거리, 홈플러스·구미IC·사곡동 상권 인접으로 생활 동선 최상</li><li>102동 4층(1억)은 ‘보증보험가입가능’ 명시 및 KB 전세가율 83.33%</li></ul>
+                  </div>
+                  <div class="pc-box pc-cons">
+                    <h4>⚠️ 주의·단점</h4>
+                    <ul><li>지하주차장(2~4층)이 아파트 출입구와 바로 연결되지 않는 동이 있어 실외 이동 불편</li><li>오후 6시 이후 주차 자리 부족, 구축이라 단열·우풍 다소 아쉬움</li><li>106동 1층(1억 3,500만)은 HUG 심사 시 KB 하위평균가(1.5억)×90%=1.35억 턱걸이 주의!</li></ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-15573-zb" hidden="until-found">
+              <div class="panel-inner">
+                <div class="muted-small">직방에 등록된 거주민 리뷰가 없습니다. ‘당근·네이버 후기’ 탭의 살아본 후기를 확인하세요.</div>
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-15573-dg" hidden="until-found">
+              <div class="panel-inner">
+                <div class="quote-list">
+                  <div class="quote-item">
+                    <div class="quote-meta">당근부동산 이웃 ‘살아본 후기’ 요약</div>
+                    <div>살아본 후기 22건: “사곡역 도보 4분, 모든 지역 10분 내 이동, 정남향 바람 잘 통함” / “오후 6시 이후 주차 어렵고 지하주차장 걸어 올라오기 힘듦, 단열 다소 아쉽”.</div>
+                    <div style="margin-top:6px"><a href="https://realty.daangn.com/complexes/17368653?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D" target="_blank" rel="noopener">당근부동산 원문 보기 ↗</a></div>
+                  </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="complex-card" id="cpx-15593"
+          data-dong="임은동"
+          data-year="1994"
+          data-elev="1"
+          data-has-interior="0"
+          data-drive="7"
+          data-ratio="74.07"
+          data-cost="8000"
+          data-order="5">
+          <div class="cpx-top">
+            <div>
+              <div class="cpx-title-row">
+                <h3>대동타운</h3>
+                <span class="badge b-primary">임은동 · 1994년</span>
+                
+                <span class="badge b-gray">🛗 승강기 있음</span>
+                <span class="badge b-warn">공단냄새: 낮음~보통</span>
+              </div>
+              <div class="cpx-addr">경북 구미시 임은동 371-2 (임은길 55-2) · 306세대 · 삼보건설 · 사곡고 자차 <strong>7분 (3.9km)</strong></div>
+            </div>
+            <div class="cpx-rating" title="직방 거주민 리뷰 평점">★ 직방 3.5 / 5.0</div>
+          </div>
+
+          <div class="cpx-body">
+            <div>
+              
+                <div class="gallery-empty">
+                  현재 네이버·직방·당근에 등록된 실사진이 없습니다.<br>네이버 부동산 원문 링크에서 최신 등록 여부를 확인하세요.
+                </div>
+              
+            </div>
+
+            <div>
+              <div class="spec-grid">
+                <div class="spec-box"><span class="spec-k">🚗 주차 환경</span><span class="spec-v">191대 (세대당 0.62대)</span></div>
+                <div class="spec-box"><span class="spec-k">🛗 엘리베이터 / 구조</span><span class="spec-v">있음 (18층)</span></div>
+                <div class="spec-box"><span class="spec-k">🚉 대경선 사곡역</span><span class="spec-v">자차 약 8분</span></div>
+                <div class="spec-box"><span class="spec-k">🌬️ 1공단 악취 체감</span><span class="spec-v">임은동 생활권이지만 북측 공단 인접 구간과 가까워 임장 시 체감 권장</span></div>
+              </div>
+
+              
+                <div class="unit-box">
+                  <div class="unit-head">
+                    <span class="unit-name">#5 대동타운 1동 · 2/18층 · 남향</span>
+                    <span class="unit-price">전세 4,000만 원</span>
+                  </div>
+                  <div class="unit-meta">
+                    전용 59.96㎡(18.1평) / 공급 87.85㎡(27평) · 2/1개 · 월평균 관리비 <strong>8만 6,590원</strong> (여름 8만 5,623원 / 겨울 8만 7,731원)
+                  </div>
+                  <div class="ratio-wrap">
+                    <span>전세가율(KB 일반가 5,400만)</span>
+                    <div class="ratio-bar" aria-hidden="true">
+                      <div class="ratio-fill fill-safe" style="width:74.07%"></div>
+                    </div>
+                    <strong>74.07%</strong>
+                  </div>
+                  <div class="unit-meta" style="margin-bottom:6px">
+                    하위평균가 4,900만 · 최근 매매 4,500만 (26-10-27, 10층) · 대출 3,200만 / 자기자금 800만 / <strong>지원 후 월 0.8만</strong>
+                  </div>
+                  <div class="unit-desc">💬 귀한전세매물,강화마루,화장실수리됨 등록 2026. 12. 08.</div>
+                  
+                  
+                  
+                  
+                  
+                  <div class="unit-foot">
+                    <span>일반 등록 매물 · 입주 즉시입주 · 중개사: 임오 공인중개사 (054-462-1376)</span>
+                    <a class="btn-link" href="https://fin.land.naver.com/articles/2666628150" target="_blank" rel="noopener">네이버 매물 원문 ↗</a>
+                  </div>
+                </div>
+              
+            </div>
+          </div>
+
+          <div class="cpx-reviews">
+            <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="대동타운 후기 탭">
+              <button type="button" role="tab" id="tab-15593-sum" aria-selected="true" focusgroupstart>장단점 요약</button>
+              <button type="button" role="tab" id="tab-15593-zb" aria-selected="false">직방 거주민 리뷰 (4)</button>
+              <button type="button" role="tab" id="tab-15593-dg" aria-selected="false">당근·네이버 후기</button>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-15593-sum" tabindex="0">
+              <div class="panel-inner">
+                <div class="pros-cons">
+                  <div class="pc-box pc-pros">
+                    <h4>👍 실거주 장점</h4>
+                    <ul><li>보증금 4,000만(자기자금 800만), 월 이자 약 0.8만 원으로 압도적 주거비 절감</li><li>전세가율 74.07%(KB 5,400만), 강화마루·화장실 수리 완료, 즉시입주</li><li>채광 양호 및 왕산초 도보 9분, 사곡고 자차 7분</li></ul>
+                  </div>
+                  <div class="pc-box pc-cons">
+                    <h4>⚠️ 주의·단점</h4>
+                    <ul><li>세대당 0.62대로 이중주차 빈번 (아침 출근 시 차 밀어야 하는 후기 존재)</li><li>도보권 상가가 다소 적고 구축 방음·단열 편차</li><li>일반 등록 매물이므로 집주인 확인·등기부 무융자 여부 별도 점검 필수</li></ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-15593-zb" hidden="until-found">
+              <div class="panel-inner">
+                
+                  <div class="quote-list">
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>유 초 중 까지는 계속 여기서 키울수있어요 고등학교는 좀 멀리있지만 걸어서도 갈수있는거리고요 주변 공장에서 일하시는 분들이라면 진짜 추천드립니다 뭐 마트나 편의점도 많고요 음식 시켜먹을곳도 정말 많습니다 일단 구미역이나 공단 가는 버스들이 3분정도만 걸어가면 있고 공장들도 주변에 있어서 출퇴근 편합니다 새벽6시부터 차막히고요 오후6시쯤되면 또 차막힙니다 코앞에 GS25와 중대형마트가있고 좀만 걸어가다보면 CU가 2개있고 중대형마트가 2개 더있습니다 롯데마트…</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>위에 말했듯이 근처에 문화를 즐길 수 있는 커피숍 음식점 미용실과 마트 편의점이 근처에 있어서 멀리 안 가고도 충분히 의식주 해결할 수 있어요! 학교도 중학교 초등학교 근처라서 학부모님들 거주하시기에는 너무 좋은 거 같습니다!! 단, 공단동 근처라서 공기가 많이 쾌적하지 않다는 점! 기억해주셔요ㅜㅜ! 아차, 저희 아파트가 다른 아파트보다 조금 저렴한 편이에요! 저는 굉장히 만족하면서 거주 중입니다^^ 시내 (번화가)로 가는 버스노선이 작고, 배차시간도 길어…</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>주변아파트에 비해 저렴하지만 층간소음보다 옆에집소음이 있어 추천은 못하겠음 마트가까운건지ㅡㅎ은거같습니다 걸어가면 정류장이지만 아직 버스노선이 많지않아 매번 택시타고 나가고 배차간격도 너무 길다보니 대중교통은 자주못씀 앞에는 마트 옆에는 주민센터와 세탁소 그리구 마을금고가있지만 인도가업다보니 아무래도 위험한거같네요 주차장관리가..아무래도 차 댈곳이없어서 저녁되면 맨날 찾기 힘들고 그리구 안에 시설하고 관리를 좀 철저히했음조겧습니다 베란다가 트여있어서 좋으나 …</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 2016년까지 거주</div>
+                        <div>가까이에 대형 마트 있고 번화가와 멀지않은 동내라 이동이 편이하다, 버스 노선 과 배차간격이 일정해 이동하기 매우편리하고 햇볕이 잘드는 아파트라 곰팡이도 없고 쾌적하지만 공장단지 근처라 공기의 질이 나쁜점이 있어 별4개를주엇다 많은 교통편(버스)가 배차시간짧게 운행하여 여러곳으로 자유롭게 다닐 수 있다,단 구미에는 지하철이 없기때문에 버스라는 제한적 교통수단이 존재한다.퇴근시간 출퇴근시간 교통체중이 극심해 대중교통을 적극 추천한다.. 주변엔 대형마트(홈플러…</div>
+                      </div>
+                    
+                  </div>
+                  <div class="muted-small" style="margin-top:8px"><a href="https://www.zigbang.com/home/apt/danjis/12174" target="_blank" rel="noopener">직방 단지 페이지에서 전체 리뷰 보기 ↗</a></div>
+                
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-15593-dg" hidden="until-found">
+              <div class="panel-inner">
+                <div class="quote-list">
+                  <div class="quote-item">
+                    <div class="quote-meta">당근부동산 이웃 ‘살아본 후기’ 요약</div>
+                    <div>“채광 좋고 조용함” / “상가가 다소 적고 이중주차 밀고 출근해야 할 때가 있음”.</div>
+                    <div style="margin-top:6px"><a href="https://realty.daangn.com/complexes/17366732?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D" target="_blank" rel="noopener">당근부동산 원문 보기 ↗</a></div>
+                  </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="complex-card" id="cpx-105757"
+          data-dong="임은동"
+          data-year="2015"
+          data-elev="1"
+          data-has-interior="1"
+          data-drive="6"
+          data-ratio="89.02"
+          data-cost="130000"
+          data-order="6">
+          <div class="cpx-top">
+            <div>
+              <div class="cpx-title-row">
+                <h3>구미임은삼도뷰엔빌W</h3>
+                <span class="badge b-primary">임은동 · 2015년</span>
+                <span class="badge b-safe">⭐ 유일한 2011+ 통과</span>
+                <span class="badge b-gray">🛗 승강기 있음</span>
+                <span class="badge b-safe">공단냄새: 낮음</span>
+              </div>
+              <div class="cpx-addr">경북 구미시 임은동 822 (왕산로 28-12) · 994세대 · 삼도주택(주) · 사곡고 자차 <strong>6분 (3.5km)</strong></div>
+            </div>
+            <div class="cpx-rating" title="직방 거주민 리뷰 평점">★ 직방 4.1 / 5.0</div>
+          </div>
+
+          <div class="cpx-body">
+            <div>
+              
+                <div class="gallery-grid">
+                  
+                    <button type="button" class="gallery-item is-first"
+                      data-cpx="105757" data-idx="0"
+                      aria-label="매물 내부 사진 확대 보기">
+                      <img src="images/art_2670198372_1.jpg" alt="매물 내부 사진">
+                      <span class="g-tag">내부</span>
+                    </button>
+                  
+                    <button type="button" class="gallery-item "
+                      data-cpx="105757" data-idx="1"
+                      aria-label="매물 내부 사진 확대 보기">
+                      <img src="images/art_2670198372_2.jpg" alt="매물 내부 사진">
+                      <span class="g-tag">내부</span>
+                    </button>
+                  
+                    <button type="button" class="gallery-item "
+                      data-cpx="105757" data-idx="2"
+                      aria-label="구미임은삼도뷰엔빌W 평면도 확대 보기">
+                      <img src="images/fp_105757_t1.jpg" alt="구미임은삼도뷰엔빌W 평면도">
+                      <span class="g-tag">평면도</span>
+                    </button>
+                  
+                </div>
+                <div class="gallery-note">
+                  총 3장 저장됨 (클릭 시 확대)
+                </div>
+              
+            </div>
+
+            <div>
+              <div class="spec-grid">
+                <div class="spec-box"><span class="spec-k">🚗 주차 환경</span><span class="spec-v">1,164대 (세대당 1.17대 · 지하주차장)</span></div>
+                <div class="spec-box"><span class="spec-k">🛗 엘리베이터 / 구조</span><span class="spec-v">있음 (17층 계단식)</span></div>
+                <div class="spec-box"><span class="spec-k">🚉 대경선 사곡역</span><span class="spec-v">자차 약 7~8분 (도보 이동은 다소 멂)</span></div>
+                <div class="spec-box"><span class="spec-k">🌬️ 1공단 악취 체감</span><span class="spec-v">1공단 중심에서 남측·산자락 안쪽으로 비켜나 악취 영향이 가장 적은 편</span></div>
+              </div>
+
+              
+                <div class="unit-box">
+                  <div class="unit-head">
+                    <span class="unit-name">#1 구미임은삼도뷰엔빌W 102동 · 17/17층 · 남동향</span>
+                    <span class="unit-price">전세 1억 5,000만 원</span>
+                  </div>
+                  <div class="unit-meta">
+                    전용 59.96㎡(18.1평) / 공급 79.87㎡(24평) · 3/2개 · 월평균 관리비 <strong>15만 2,376원</strong> (여름 17만 9,487원 / 겨울 14만 8,101원)
+                  </div>
+                  <div class="ratio-wrap">
+                    <span>전세가율(KB 일반가 1억 6,850만)</span>
+                    <div class="ratio-bar" aria-hidden="true">
+                      <div class="ratio-fill fill-warn" style="width:89.02%"></div>
+                    </div>
+                    <strong>89.02%</strong>
+                  </div>
+                  <div class="unit-meta" style="margin-bottom:6px">
+                    하위평균가 1억 5,000만 · 최근 매매 1억 6,800만 (26-12-01, 12층) · 대출 1억 2,000만 / 자기자금 3,000만 / <strong>지원 후 월 13.0만</strong>
+                  </div>
+                  <div class="unit-desc">💬 일조권,뷰 엄청 좋음. 내부 깔끔함. 27.2월입주</div>
+                  <div class="unit-warn">⚠️ KB 90% 한도(1억 5,165만) 턱걸이 · 한국부동산원 시세(1억 6,600만) 대비 90.36% → 계약 전 HUG 한도 재확인 & 탑층 누수 체크!</div>
+                  
+                  
+                  
+                  
+                  <div class="unit-foot">
+                    <span>집주인확인매물 2026. 12. 24. · 입주 2027년 02월 18일 · 중개사: 금공인중개사사무소 (054-451-8949010-5248-3300)</span>
+                    <a class="btn-link" href="https://fin.land.naver.com/articles/2670198372" target="_blank" rel="noopener">네이버 매물 원문 ↗</a>
+                  </div>
+                </div>
+              
+            </div>
+          </div>
+
+          <div class="cpx-reviews">
+            <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="구미임은삼도뷰엔빌W 후기 탭">
+              <button type="button" role="tab" id="tab-105757-sum" aria-selected="true" focusgroupstart>장단점 요약</button>
+              <button type="button" role="tab" id="tab-105757-zb" aria-selected="false">직방 거주민 리뷰 (5)</button>
+              <button type="button" role="tab" id="tab-105757-dg" aria-selected="false">당근·네이버 후기</button>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-105757-sum" tabindex="0">
+              <div class="panel-inner">
+                <div class="pros-cons">
+                  <div class="pc-box pc-pros">
+                    <h4>👍 실거주 장점</h4>
+                    <ul><li>유일한 2011년 이후 준신축(2015) + 1억 5,000만 이하 + 보증보험 권역 매물</li><li>지하주차장·헬스장·골프연습장·초품아(왕산초 도보 1분) 등 쾌적한 대단지 관리</li><li>남구미IC·3사 대형마트(자차 5~10분)·왕산 산책로 인접, 공단 악취 최소</li></ul>
+                  </div>
+                  <div class="pc-box pc-cons">
+                    <h4>⚠️ 주의·단점</h4>
+                    <ul><li>KB 일반가(1억 6,850만) 대비 전세가율 89.02% 턱걸이 (한국부동산원 1억 6,600만=90.36%)</li><li>단지 주변 외식·상권이 약해 자차 생활 권장 (바로 옆 상모동 상권 이용)</li><li>탑층(17/17층)이라 여름 냉방·천장 누수 점검 필요, 입주일 2027.02.18 고정</li></ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-105757-zb" hidden="until-found">
+              <div class="panel-inner">
+                
+                  <div class="quote-list">
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>출퇴근 가깝고, ic가깝고,  3사마트 가깝고, 헬스장 훌륭하고, 준신축 초품아, 특히 어린 자녀 키우기 딱임. 싸고 가성비 갑임. 나무랄거 없음 출퇴근 거리가 가까워요. 버스타기 불편한점은 있으나 자차 있으면 문제될거 전혀 없음. Ic가 가까워서 접근성 좋음 상권이 약하다고 하나 대백마트 있고,  아파트 상가에 있을꺼 다 있고, 공원도 있고, 유흥가 없어서 좋아요, 3사 대형마트 가깝고, ic가까워서 좋음 특히 아파트 헬스장이 웬만한 헬스장 시설보다 좋아…</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 2021년까지 거주</div>
+                        <div>동네 조용하고, 층간소음도 전혀없어요(잘지엇음) 학교도있고 초등핵교까지 끝내주게 좋아요 가성비 이만한 아파트 없음 구미는 일부 아파트 말고는 다들 차타고 다녀야함. 마트, ic 다 가까움. 가성비 이만한 아파트 없음 대형마트, IC, 뒷동산, 초등,중등, 식자재마트  다있습니다^^ 가성비 이만한 아파트 없음 항시 깔끔함, 주차공간은 좀 부족함...애들 키우는집이 거의 100프로라서 가구당 주차대수는 1.75대인데 실제 가구당 2대씩 있음.. 가성비 이만한 …</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>상권이 약한게 단점이나 구조며 층간소음등 만족하면 살아요. 초등 .. 남아는 중등까지 키우기좋아요. 구미 전제척으로 대중교통은 안좋으니 건너띄고 남구미IC가깝고 집앞에 도로가 넓어 차도 안막혀요. 집앞에 편의점 식자재마트있고 차로 5~10분거리에 3사마트 다있어서 편리합니다. 집뒤에 산책로 등산로있어서 좋아요. 단지 깨끗하고 안좋은거 없는거같아요. 택배보관도 잘해주시고 관리실직원들도 친절해요. 여름에 물놀이장도 좋아요. 32평 층간소음 느낀적없이 넘 조용해…</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 현재 거주 중</div>
+                        <div>한줄요약으로 가족이 산다해도 추천 할 아파트입니다 살면서 단 한번도 불편함을 느끼지 못했네요 대주교통 이용에 있어선 구미 자체가 불편하니 배제하고 자차이용시 IC가 근처에 있어 교외 이동이 편하고 국내 대형마트 3사가 모두 차량 5분이면 이동가능 해서 좋아요 바로 옆동이 구미 상권지역인 상모동이 있어 필요시 이용하기 용이하고 초등학교 등교가 아파트 정문에서 30초면 도착할 수 있어요 단지 상가에 대형 식자제마트도 존재해 기본적인 장을 보기에도 너무 좋아요 …</div>
+                      </div>
+                    
+                      <div class="quote-item">
+                        <div class="quote-meta">직방 거주민 · 2017년까지 거주</div>
+                        <div>특히 아이들 키우기에 너무좋고 주변에 인프라가 구축되어있어서 좋아요 교통도 너무편리합니다 예전에 소도로였으나 현재 왕복8차선으로 확장공사로 교통정체가 전혀없으며 남구미IC랑 가까워서 너무편리합니다 대형마트.병원.교육환경이 좋습니다 특히 왕산초등학교는 2018년 2019년도  2년연속 오케스트라 전국대회에서 2연패에 달성하였고 현재는 예술거점학교로 선정되어서 전국에서 각방을 받고있네요 뉴스에 기사 실려있네요 경로당.휘트니스센터.스터디룸.키즈카페.스크린연습장.…</div>
+                      </div>
+                    
+                  </div>
+                  <div class="muted-small" style="margin-top:8px"><a href="https://www.zigbang.com/home/apt/danjis/23789" target="_blank" rel="noopener">직방 단지 페이지에서 전체 리뷰 보기 ↗</a></div>
+                
+              </div>
+            </div>
+            <div role="tabpanel" aria-labelledby="tab-105757-dg" hidden="until-found">
+              <div class="panel-inner">
+                <div class="quote-list">
+                  <div class="quote-item">
+                    <div class="quote-meta">당근부동산 이웃 ‘살아본 후기’ 요약</div>
+                    <div>조용하고 공기 쾌적하며 단지 관리가 잘 된다는 후기가 다수. 다만 주변 상권이 부족해 자차가 편리함.</div>
+                    <div style="margin-top:6px"><a href="https://realty.daangn.com/complexes/17367414?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D" target="_blank" rel="noopener">당근부동산 원문 보기 ↗</a></div>
+                  </div>
+                  
+                    <div class="quote-item">
+                      <div class="quote-meta">네이버 부동산 단지 토론</div>
+                      <div>입주민: “구조며 1공단 출퇴근은 참 좋습니다. 안타까운 건 가격 때문인지 내부 자재는 좀 아쉬운 편…” (4년 전)</div>
+                    </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. Responsive Comparison Table -->
+    <section id="compare">
+      <div class="sec-head">
+        <h2>📊 추천 10개 매물 한눈에 비교표</h2>
+        <p>열 제목을 클릭해 정렬할 수 있으며, 단지명을 누르면 해당 단지 사진·후기 카드로 이동합니다.</p>
+      </div>
+      <div tabindex="0" role="region" aria-labelledby="compare-caption" class="table-wrapper">
+        <table class="compare-tbl" id="compare-table">
+          <caption id="compare-caption">경북 구미시 사곡고 통근권 전세 10개 매물 핵심 지표 (KB시세 2026.12.21~25 / 연 2.3% · 구미시 지원 반영)</caption>
+          <thead>
+            <tr>
+              <th>단지 / 동·층</th>
+              <th><button type="button" class="sort-th" data-sort="year">준공연도 ↕</button></th>
+              <th>전용(평)</th>
+              <th><button type="button" class="sort-th" data-sort="deposit">전세보증금 ↕</button></th>
+              <th>KB 일반 / 하위</th>
+              <th><button type="button" class="sort-th" data-sort="ratio">전세가율 ↕</button></th>
+              <th><button type="button" class="sort-th" data-sort="drive">사곡고 ↕</button></th>
+              <th><button type="button" class="sort-th" data-sort="net">지원 후 월 이자 ↕</button></th>
+              <th>관리비(월)</th>
+              <th>링크</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr data-year="2015" data-deposit="150000000" data-ratio="89.02" data-drive="6" data-net="130000">
+                <th><a href="#cpx-105757">구미임은삼도뷰엔빌W</a><br><span class="muted-small">102동 · 17/17층</span></th>
+                <td data-label="준공연도">2015</td>
+                <td data-label="전용(평)">59.96㎡ (18.1평)</td>
+                <td data-label="전세보증금"><strong>1억 5,000만 원</strong></td>
+                <td data-label="KB 일반/하위">1억 6,850만<br><span class="muted-small">하위 1억 5,000만</span></td>
+                <td data-label="전세가율"><span class="badge b-warn">89.02%</span></td>
+                <td data-label="사곡고">6분 (3.5km)</td>
+                <td data-label="지원 후 월 이자"><strong>13.0만</strong></td>
+                <td data-label="관리비(월)">15만 2,376원</td>
+                <td data-label="링크"><a href="https://fin.land.naver.com/articles/2670198372" target="_blank" rel="noopener">원문 ↗</a></td>
+              </tr>
+            
+              <tr data-year="2001" data-deposit="100000000" data-ratio="83.33" data-drive="3" data-net="53333">
+                <th><a href="#cpx-15573">보성황실타운2차</a><br><span class="muted-small">102동 · 4/18층</span></th>
+                <td data-label="준공연도">2001</td>
+                <td data-label="전용(평)">59.98㎡ (18.1평)</td>
+                <td data-label="전세보증금"><strong>1억원</strong></td>
+                <td data-label="KB 일반/하위">1억 2,000만<br><span class="muted-small">하위 9,500만</span></td>
+                <td data-label="전세가율"><span class="badge b-safe">83.33%</span></td>
+                <td data-label="사곡고">3분 (1.3km)</td>
+                <td data-label="지원 후 월 이자"><strong>5.3만</strong></td>
+                <td data-label="관리비(월)">11만 8,773원</td>
+                <td data-label="링크"><a href="https://fin.land.naver.com/articles/2667087258" target="_blank" rel="noopener">원문 ↗</a></td>
+              </tr>
+            
+              <tr data-year="2001" data-deposit="135000000" data-ratio="84.38" data-drive="3" data-net="107000">
+                <th><a href="#cpx-15573">보성황실타운2차</a><br><span class="muted-small">106동 · 1/16층</span></th>
+                <td data-label="준공연도">2001</td>
+                <td data-label="전용(평)">84.97㎡ (25.7평)</td>
+                <td data-label="전세보증금"><strong>1억 3,500만 원</strong></td>
+                <td data-label="KB 일반/하위">1억 6,000만<br><span class="muted-small">하위 1억 5,000만</span></td>
+                <td data-label="전세가율"><span class="badge b-safe">84.38%</span></td>
+                <td data-label="사곡고">3분 (1.3km)</td>
+                <td data-label="지원 후 월 이자"><strong>10.7만</strong></td>
+                <td data-label="관리비(월)">16만 8,268원</td>
+                <td data-label="링크"><a href="https://fin.land.naver.com/articles/2669507137" target="_blank" rel="noopener">원문 ↗</a></td>
+              </tr>
+            
+              <tr data-year="1996" data-deposit="70000000" data-ratio="82.35" data-drive="6" data-net="14000">
+                <th><a href="#cpx-4236">한솔</a><br><span class="muted-small">101동 · 저/15층</span></th>
+                <td data-label="준공연도">1996</td>
+                <td data-label="전용(평)">59.94㎡ (18.1평)</td>
+                <td data-label="전세보증금"><strong>7,000만 원</strong></td>
+                <td data-label="KB 일반/하위">8,500만<br><span class="muted-small">하위 7,250만</span></td>
+                <td data-label="전세가율"><span class="badge b-safe">82.35%</span></td>
+                <td data-label="사곡고">6분 (3.5km)</td>
+                <td data-label="지원 후 월 이자"><strong>1.4만</strong></td>
+                <td data-label="관리비(월)">9만 5,056원</td>
+                <td data-label="링크"><a href="https://fin.land.naver.com/articles/2668383942" target="_blank" rel="noopener">원문 ↗</a></td>
+              </tr>
+            
+              <tr data-year="1994" data-deposit="40000000" data-ratio="74.07" data-drive="7" data-net="8000">
+                <th><a href="#cpx-15593">대동타운</a><br><span class="muted-small">1동 · 2/18층</span></th>
+                <td data-label="준공연도">1994</td>
+                <td data-label="전용(평)">59.96㎡ (18.1평)</td>
+                <td data-label="전세보증금"><strong>4,000만 원</strong></td>
+                <td data-label="KB 일반/하위">5,400만<br><span class="muted-small">하위 4,900만</span></td>
+                <td data-label="전세가율"><span class="badge b-safe">74.07%</span></td>
+                <td data-label="사곡고">7분 (3.9km)</td>
+                <td data-label="지원 후 월 이자"><strong>0.8만</strong></td>
+                <td data-label="관리비(월)">8만 6,590원</td>
+                <td data-label="링크"><a href="https://fin.land.naver.com/articles/2666628150" target="_blank" rel="noopener">원문 ↗</a></td>
+              </tr>
+            
+              <tr data-year="1993" data-deposit="35000000" data-ratio="81.4" data-drive="9" data-net="7000">
+                <th><a href="#cpx-15551">행복</a><br><span class="muted-small">101동 · 6/15층</span></th>
+                <td data-label="준공연도">1993</td>
+                <td data-label="전용(평)">49.55㎡ (15.0평)</td>
+                <td data-label="전세보증금"><strong>3,500만 원</strong></td>
+                <td data-label="KB 일반/하위">4,300만<br><span class="muted-small">하위 2,800만</span></td>
+                <td data-label="전세가율"><span class="badge b-safe">81.40%</span></td>
+                <td data-label="사곡고">9분 (4.3km)</td>
+                <td data-label="지원 후 월 이자"><strong>0.7만</strong></td>
+                <td data-label="관리비(월)">7만 8,309원</td>
+                <td data-label="링크"><a href="https://fin.land.naver.com/articles/2670081061" target="_blank" rel="noopener">원문 ↗</a></td>
+              </tr>
+            
+              <tr data-year="1990" data-deposit="40000000" data-ratio="61.54" data-drive="8" data-net="8000">
+                <th><a href="#cpx-4223">로얄타운</a><br><span class="muted-small">103동 · 2/5층</span></th>
+                <td data-label="준공연도">1990 <span class='badge b-danger'>무승강기</span></td>
+                <td data-label="전용(평)">40.73㎡ (12.3평)</td>
+                <td data-label="전세보증금"><strong>4,000만 원</strong></td>
+                <td data-label="KB 일반/하위">6,500만<br><span class="muted-small">하위 5,700만</span></td>
+                <td data-label="전세가율"><span class="badge b-safe">61.54%</span></td>
+                <td data-label="사곡고">8분 (3.2km)</td>
+                <td data-label="지원 후 월 이자"><strong>0.8만</strong></td>
+                <td data-label="관리비(월)">4만 7,750원</td>
+                <td data-label="링크"><a href="https://fin.land.naver.com/articles/2666294198" target="_blank" rel="noopener">원문 ↗</a></td>
+              </tr>
+            
+              <tr data-year="1990" data-deposit="55000000" data-ratio="66.27" data-drive="8" data-net="11000">
+                <th><a href="#cpx-4223">로얄타운</a><br><span class="muted-small">101동 · 5/5층</span></th>
+                <td data-label="준공연도">1990 <span class='badge b-danger'>무승강기</span></td>
+                <td data-label="전용(평)">50.36㎡ (15.2평)</td>
+                <td data-label="전세보증금"><strong>5,500만 원</strong></td>
+                <td data-label="KB 일반/하위">8,300만<br><span class="muted-small">하위 7,500만</span></td>
+                <td data-label="전세가율"><span class="badge b-safe">66.27%</span></td>
+                <td data-label="사곡고">8분 (3.2km)</td>
+                <td data-label="지원 후 월 이자"><strong>1.1만</strong></td>
+                <td data-label="관리비(월)">5만 9,040원</td>
+                <td data-label="링크"><a href="https://fin.land.naver.com/articles/2669167081" target="_blank" rel="noopener">원문 ↗</a></td>
+              </tr>
+            
+              <tr data-year="1988" data-deposit="95000000" data-ratio="61.29" data-drive="5" data-net="45667">
+                <th><a href="#cpx-4232">우방1차</a><br><span class="muted-small">1동 · 5/5층</span></th>
+                <td data-label="준공연도">1988 <span class='badge b-danger'>무승강기</span></td>
+                <td data-label="전용(평)">78.18㎡ (23.6평)</td>
+                <td data-label="전세보증금"><strong>9,500만 원</strong></td>
+                <td data-label="KB 일반/하위">1억 5,500만<br><span class="muted-small">하위 1억 4,500만</span></td>
+                <td data-label="전세가율"><span class="badge b-safe">61.29%</span></td>
+                <td data-label="사곡고">5분 (2.6km)</td>
+                <td data-label="지원 후 월 이자"><strong>4.6만</strong></td>
+                <td data-label="관리비(월)">7만 6,387원</td>
+                <td data-label="링크"><a href="https://fin.land.naver.com/articles/2665219878" target="_blank" rel="noopener">원문 ↗</a></td>
+              </tr>
+            
+              <tr data-year="1988" data-deposit="90000000" data-ratio="75" data-drive="5" data-net="38000">
+                <th><a href="#cpx-4232">우방1차</a><br><span class="muted-small">6동 · 3/5층</span></th>
+                <td data-label="준공연도">1988 <span class='badge b-danger'>무승강기</span></td>
+                <td data-label="전용(평)">66.01㎡ (20.0평)</td>
+                <td data-label="전세보증금"><strong>9,000만 원</strong></td>
+                <td data-label="KB 일반/하위">1억 2,000만<br><span class="muted-small">하위 1억 1,000만</span></td>
+                <td data-label="전세가율"><span class="badge b-safe">75.00%</span></td>
+                <td data-label="사곡고">5분 (2.6km)</td>
+                <td data-label="지원 후 월 이자"><strong>3.8만</strong></td>
+                <td data-label="관리비(월)">6만 4,496원</td>
+                <td data-label="링크"><a href="https://fin.land.naver.com/articles/2669667720" target="_blank" rel="noopener">원문 ↗</a></td>
+              </tr>
+            
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Monthly Housing Cost Simulator -->
+    <section id="simulator">
+      <div class="sec-head">
+        <h2>💰 실질 월 주거비 시뮬레이터</h2>
+        <p>매물을 선택하거나 보증금을 직접 입력해 청년 버팀목(80%) 금리, 구미시 이자지원, 관리비, HUG 보증료 환급 후 실제 부담을 계산해 보세요.</p>
+      </div>
+      <div class="sim-card">
+        <div>
+          <div class="field">
+            <label for="sim-preset">추천 매물 불러오기</label>
+            <select id="sim-preset">
+              <option value="custom">직접 입력</option>
+              <option value="2670198372" selected>#1 구미임은삼도뷰엔빌W 102동 (1억 5,000만 원 / 관리비 15만 2,376원)</option><option value="2667087258" >#2 보성황실타운2차 102동 (1억원 / 관리비 11만 8,773원)</option><option value="2669507137" >#3 보성황실타운2차 106동 (1억 3,500만 원 / 관리비 16만 8,268원)</option><option value="2668383942" >#4 한솔 101동 (7,000만 원 / 관리비 9만 5,056원)</option><option value="2666628150" >#5 대동타운 1동 (4,000만 원 / 관리비 8만 6,590원)</option><option value="2670081061" >#6 행복 101동 (3,500만 원 / 관리비 7만 8,309원)</option><option value="2666294198" >#7 로얄타운 103동 (4,000만 원 / 관리비 4만 7,750원)</option><option value="2669167081" >#8 로얄타운 101동 (5,500만 원 / 관리비 5만 9,040원)</option><option value="2665219878" >#9 우방1차 1동 (9,500만 원 / 관리비 7만 6,387원)</option><option value="2669667720" >#10 우방1차 6동 (9,000만 원 / 관리비 6만 4,496원)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sim-deposit">전세보증금 (만 원)</label>
+            <input type="number" id="sim-deposit" value="15000" min="1000" max="30000" step="100">
+          </div>
+          <div class="field">
+            <label for="sim-maint">월 평균 관리비 (만 원)</label>
+            <input type="number" id="sim-maint" value="15.2" min="0" max="50" step="0.5">
+          </div>
+          <div class="field">
+            <label>청년 버팀목 적용 금리 (연소득 2천~4천 기준)</label>
+            <div class="radio-row">
+              <button type="button" class="chip" data-rate="2.2" aria-pressed="false">연 2.2% (전자계약)</button>
+              <button type="button" class="chip" data-rate="2.3" aria-pressed="true">연 2.3% (지방 기본)</button>
+              <button type="button" class="chip" data-rate="2.5" aria-pressed="false">연 2.5% (우대 미적용)</button>
+            </div>
+          </div>
+          <div class="field">
+            <label style="display:flex;align-items:center;gap:8px;cursor:pointer">
+              <input type="checkbox" id="sim-gumi" checked style="width:17px;height:17px;accent-color:var(--primary)">
+              구미시 청년 전·월세 보증금 대출이자 지원 반영 (연 2% · 최대 120만 원)
+            </label>
+          </div>
+        </div>
+        <div class="sim-out" aria-live="polite">
+          <div class="sim-total-label">이자지원 반영 후 예상 총 월 주거비 (이자 + 관리비)</div>
+          <div class="sim-total" id="sim-total">약 28.2만 원</div>
+          <div class="sim-row"><span>버팀목 대출액 (80%)</span><strong id="sim-loan">1억 2,000만 원</strong></div>
+          <div class="sim-row"><span>필요 자기자금 (20%)</span><strong id="sim-self">3,000만 원</strong></div>
+          <div class="sim-row"><span>지원 전 월 대출이자</span><strong id="sim-gross">23.0만 원</strong></div>
+          <div class="sim-row"><span>구미시 이자지원 (월 환산)</span><strong id="sim-support" style="color:var(--safe)">-10.0만 원</strong></div>
+          <div class="sim-row"><span>지원 후 실질 월 이자</span><strong id="sim-net" style="color:var(--primary)">13.0만 원</strong></div>
+          <div class="sim-row"><span>HUG 보증료(2년, 약 0.14%/년)</span><strong id="sim-hug">약 42만 원 → 환급 후 0~2만 원</strong></div>
+          <p class="muted-small" style="margin:10px 0 0">※ 구미시 이자지원은 6개월 이상 이자 상환 후 사후 신청(생애 1회, 최대 2년). 보증료 지원은 청년 100%(최대 40만 원 한도) 적용.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Teacher Insider Tips -->
+    <section id="teacher-guide">
+      <div class="sec-head">
+        <h2>🎓 국공립 교사 · 사곡고 발령자 맞춤 심층 가이드</h2>
+        <p>“알고 있으면 돈과 시간을 아끼는” 금융·생활권·교통·관사 핵심 정보를 추가로 조사해 정리했습니다.</p>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>🏦 1. 교사 대출 3종 비교 (버팀목이 압승!)</h3>
+          <ul>
+            <li><strong>청년전용 버팀목</strong>: <strong>연 2.2~2.3%</strong>(지방 0.2%p 인하), 보증금 80%(최대 1.5억). 1993년생 군필은 병역기간 연장 적용으로 자격 충족.</li>
+            <li><strong>공무원연금공단 주택자금 대부</strong>: 약 <strong>연 4.24%</strong>(2026년 1분기 변동 기준), 한도 최대 6,000만 원, 분기별 선착순 마감.</li>
+            <li><strong>교직원공제회 든든누리 주택대여</strong>: <strong>연 3.90%</strong>(중도상환수수료 없음, 가입 기간·탈퇴가정급여 한도 내).</li>
+            <li><strong>결론</strong>: 연봉 5천 이하·무주택인 지금은 <strong>버팀목(2.2~2.3%) + 구미시 이자지원</strong> 조합이 가장 유리! (자기자금 20% 부족 시에만 공제회·공단 보조 검토)</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>💸 2. 놓치기 쉬운 구미시 숨은 환급 2종</h3>
+          <ul>
+            <li><strong>전·월세 보증금 대출이자 지원</strong>: 대출잔액의 2% 이내, <strong>연 최대 120만 원</strong>(최대 2년). <strong>버팀목 중복 수혜 가능</strong>! 6개월 이자 상환 후 ‘청년e끌림’ 신청 (구미시 인구청년과 054-480-2523).</li>
+            <li><strong>전세보증금반환보증 보증료 지원</strong>: HUG·HF·SGI 가입 청년(연소득 5천 이하, 보증금 3억 이하) 대상 보증료 <strong>100% 전액 지원(최대 40만 원 한도)</strong>.</li>
+            <li>예: 임은삼도뷰엔빌W(1.5억) 예상 HUG 보증료 약 42만 원 → <strong>최대 40만 원 환급 시 실부담 약 2만 원!</strong></li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>🏫 3. 사곡고 교직원 관사 & 첫 발령 체크</h3>
+          <ul>
+            <li>경북교육청·구미교육지원청 소속 공립고인 사곡고는 교직원 관사 운영 내역이 있으나 공실·배정 기준은 비공개입니다.</li>
+            <li>전세 가계약 전에 <strong>사곡고 행정실</strong>에 전화해 “신규/전입 교직원 관사 공실 및 신청 가능 여부”를 먼저 확인해 보세요!</li>
+            <li>관사 입주 시 전세 이자·관리비를 연 200~300만 원 이상 절약할 수 있습니다.</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>🚆 4. 대경선 사곡역 개통 수혜 (2024.12~)</h3>
+          <ul>
+            <li>사곡역이 광역전철 전용역으로 재개통해 <strong>동대구역까지 약 35~40분</strong> 소요됩니다.</li>
+            <li>운행 간격: 출퇴근 시간대 약 <strong>19분</strong>, 평시 약 <strong>25분</strong> (평일 상·하행 98회, 시간표는 코레일톡 확인).</li>
+            <li><strong>보성황실타운2차</strong>는 사곡역 도보 4분 거리라 주말 대구 나들이·KTX 동대구역 접근성이 가장 뛰어납니다.</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>🌬️ 5. 구미 1공단 냄새 · 주차 · 마트 비교</h3>
+          <ul>
+            <li><strong>공단 악취 체감</strong>: <strong>임은동(삼도뷰엔빌W)</strong>이 1공단 중심에서 살짝 비켜나 가장 쾌적 → <strong>송정·사곡동</strong>은 풍향에 따라 간헐적 체감 → <strong>공단동(행복)</strong>은 인접 주의.</li>
+            <li><strong>3사 대형마트</strong>: 임은·송정·사곡·공단 모두 이마트·홈플러스·롯데마트 자차 5~10분권으로 매우 편리.</li>
+            <li><strong>주차 현실</strong>: 삼도뷰엔빌W(1.17대) · 보성황실2차(1.01대)만 1대 이상! 우방1차(0.35대) · 로얄타운(0.56대, 지하없음)은 평일 저녁 8시 이후 직접 임장 권장.</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>🏗️ 6. 송정 우방1차 재건축 & 저층 무승강기</h3>
+          <ul>
+            <li><strong>우방1차(1988년)</strong>는 인근 송림아파트와 달리 아직 <strong>공식 정비구역 지정·조합설립 전 초기 논의 단계</strong>입니다. 2~4년 단기 전세 거주에는 지장이 없으나 장기 거주 전 반드시 진행 상황 확인 권장.</li>
+            <li><strong>우방1차·로얄타운</strong>은 모두 <strong>5층 무엘리베이터</strong> 단지입니다. 5층은 층간소음은 없지만 여름철 복사열·장보기·이사 시 체력 소모가 크니 2~3층 매물(로얄 103동 2층, 우방 6동 3층)과 비교해 보세요.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="margin:24px 0 6px;font-size:1.08rem">🗓️ 2027.03.01 발령 기준 역산 준비 타임라인</h3>
+      <div class="timeline">
+        <div class="tl-step">
+          <div class="tl-date">2026년 12월 말 ~ 1월 초</div>
+          <div class="tl-title">관사 문의 & 후보 임장</div>
+          <div class="tl-desc">사곡고 행정실 관사 공실 확인 → 삼도뷰엔빌W·보성황실2차·우방1차/로얄타운 평일 저녁 주차·냄새 임장.</div>
+        </div>
+        <div class="tl-step">
+          <div class="tl-date">2027년 1월 중순</div>
+          <div class="tl-title">가계약 · 특약 · 기금e든든</div>
+          <div class="tl-desc">등기부·건축물대장 확인 후 특약 포함 본계약(전자계약 0.1%p 우대 권장) → 기금e든든 버팀목 사전심사 접수.</div>
+        </div>
+        <div class="tl-step">
+          <div class="tl-date">2027년 2월 중순~말</div>
+          <div class="tl-title">잔금 · 전입 · 보증료 환급</div>
+          <div class="tl-desc">삼도뷰엔빌W(2/18 입주) 등 잔금·전입신고·확정일자 → HUG 보증보험 가입 즉시 구미시 보증료 지원(최대 40만) 신청.</div>
+        </div>
+        <div class="tl-step">
+          <div class="tl-date">2027년 8월 이후</div>
+          <div class="tl-title">구미시 대출이자 지원 신청</div>
+          <div class="tl-desc">대출이자 6개월 이상 성실 상환 후 ‘청년e끌림’에서 이자 지원(연 최대 120만 원, 최대 2년) 신청!</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Waitlist 3 New/Semi-new Complexes -->
+    <section id="waitlist">
+      <div class="sec-head">
+        <h2>🔔 매물 대기·알림 걸어두면 좋은 신축·준신축 3대장</h2>
+        <p>2026.12.27 현재 전세 매물은 0건이지만, 시세·입지가 1.5억 전후 조건에 가까워 2027년 1~2월 이사철에 꼭 모니터링할 단지입니다.</p>
+      </div>
+      <div class="wait-grid">
+        
+          <article class="wait-card">
+            <div class="gallery-empty" style="border:0;border-radius:0;aspect-ratio:16/10;display:grid;place-items:center">이미지 미등록 (네이버 원문 참조)</div>
+            <div class="wait-body">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
+                <h3>공단파라디아</h3>
+                <span class="badge b-gray">공단동</span>
+              </div>
+              <div class="muted-small">2011.07 (1,280세대) · 세대당 1.2대 (총 1,554대 · 차단기 관리)</div>
+              <div><strong>시세:</strong> KB 매매 일반가 1억 7,000만 / 전세 일반가 1억 4,250만 (110B1㎡, 26.12.25)</div>
+              <div><span class="badge b-warn">현재 전세 0건 (월세 1건)</span></div>
+              <div><strong>장점:</strong> 1.5억 이하 예산에 딱 맞는 준신축 대단지, 롯데시네마·스타벅스·종합병원·터미널 도보권</div>
+              <div><strong>주의:</strong> 공단 인접 화학약품 냄새 체감 후기, 층간/벽간 소음 다소 아쉬움</div>
+              <div class="quote-item" style="font-size:0.79rem"><div class="quote-meta">직방 거주민 리뷰 발췌</div>신혼이나 혼자살기 나쁘지 않음. 초등학생 자녀가 있을경우 이사하는게 나을거 같음. 아파트 구조가 이상한지 층간방음이 다른아파트 대비 아예 안되는 수준 남구미ic 올리기도 좋고 택시, 버스 다 잘 되어있음. 공단동 근처로 출퇴근하기도 용이함. 공단쪽이라 냄새가 날때가 있음. 마트나 주변 먹거리는 생각보다 잘되어 있지만 번화…</div>
+              <div style="margin-top:auto;padding-top:8px;display:flex;gap:8px;flex-wrap:wrap">
+                <a class="btn-link" href="https://fin.land.naver.com/complexes/26149?tab=article&amp;articleTradeTypes=B1" target="_blank" rel="noopener">네이버 단지 알림 ↗</a>
+                <a class="btn-copy" href="https://www.zigbang.com/home/apt/danjis/18380" target="_blank" rel="noopener" style="display:inline-flex;align-items:center">직방 ↗</a>
+              </div>
+            </div>
+          </article>
+        
+          <article class="wait-card">
+            <div class="gallery-empty" style="border:0;border-radius:0;aspect-ratio:16/10;display:grid;place-items:center">이미지 미등록 (네이버 원문 참조)</div>
+            <div class="wait-body">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
+                <h3>구미송정미소지움</h3>
+                <span class="badge b-gray">송정동</span>
+              </div>
+              <div class="muted-small">2018.10 (140세대) · 세대당 1.3대 (총 177대)</div>
+              <div><strong>시세:</strong> KB 매매 일반가 2억 / 전세 일반가 1억 7,250만 (101㎡, 26.12.25)</div>
+              <div><span class="badge b-warn">현재 전세 0건</span></div>
+              <div><strong>장점:</strong> 송정동 준신축(2018), 조용하고 대형마트 접근성·주차 여유 양호(입주민 후기)</div>
+              <div><strong>주의:</strong> 주력 101㎡는 1.5억 초과 가능성이 높고, 소형 평형(전용 53㎡ 등) 매물 대기 필요</div>
+              
+              <div style="margin-top:auto;padding-top:8px;display:flex;gap:8px;flex-wrap:wrap">
+                <a class="btn-link" href="https://fin.land.naver.com/complexes/120913?tab=article&amp;articleTradeTypes=B1" target="_blank" rel="noopener">네이버 단지 알림 ↗</a>
+                <a class="btn-copy" href="https://www.zigbang.com/home/apt/danjis/51803" target="_blank" rel="noopener" style="display:inline-flex;align-items:center">직방 ↗</a>
+              </div>
+            </div>
+          </article>
+        
+          <article class="wait-card">
+            <div class="gallery-empty" style="border:0;border-radius:0;aspect-ratio:16/10;display:grid;place-items:center">이미지 미등록 (네이버 원문 참조)</div>
+            <div class="wait-body">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
+                <h3>구미호반써밋엘리트시티</h3>
+                <span class="badge b-gray">산동읍(확장단지)</span>
+              </div>
+              <div class="muted-small">2019.03 (2,092세대) · 세대당 1.2대 (총 2,537대 · 실내 연결)</div>
+              <div><strong>시세:</strong> KB시세 미등재 (최근 실거래 매매 1억 9,700만 / 전세 1억 5,000만, 83A㎡)</div>
+              <div><span class="badge b-warn">현재 전세 0건 (월세 1건)</span></div>
+              <div><strong>장점:</strong> 2019년 신축 대단지, 헬스장·골프연습장, 1공단과 완전 분리된 쾌적한 주거환경 (당근 후기 78개)</div>
+              <div><strong>주의:</strong> 사곡고 자차 약 20~25분, 현재 KB시세 미등재 상태라 HUG 심사 기준(실거래/공시가) 사전 확인 필수</div>
+              
+              <div style="margin-top:auto;padding-top:8px;display:flex;gap:8px;flex-wrap:wrap">
+                <a class="btn-link" href="https://fin.land.naver.com/complexes/173637?tab=article&amp;articleTradeTypes=B1" target="_blank" rel="noopener">네이버 단지 알림 ↗</a>
+                <a class="btn-copy" href="https://www.zigbang.com/home/apt/danjis/51134" target="_blank" rel="noopener" style="display:inline-flex;align-items:center">직방 ↗</a>
+              </div>
+            </div>
+          </article>
+        
+      </div>
+    </section>
+
+    <!-- 6. Interactive Inspection & Contract Checklist -->
+    <section id="checklist">
+      <div class="sec-head">
+        <h2>✅ 임장 · 계약 체크리스트 (자동 저장) & 필수 특약 복사</h2>
+        <p>체크 상태는 현재 브라우저에 자동 저장됩니다. 가계약금 입금 전 필수 특약 3가지를 그대로 복사해 요청하세요.</p>
+      </div>
+      <div class="info-grid">
+        <div class="check-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <h3 style="margin:0;font-size:1.02rem">현장 임장 · 서류 점검</h3>
+            <span class="badge b-primary" id="chk-progress">0 / 8 완료</span>
+          </div>
+          <div id="chk-list">
+            
+              <label class="chk-item">
+                <input type="checkbox" data-chk="c0">
+                <span>사곡고 행정실에 교직원 관사 공실·신청 가능 여부 문의</span>
+              </label>
+            
+              <label class="chk-item">
+                <input type="checkbox" data-chk="c1">
+                <span>등기부등본(갑구 압류·신탁 / 을구 근저당 무융자) 최신본 확인</span>
+              </label>
+            
+              <label class="chk-item">
+                <input type="checkbox" data-chk="c2">
+                <span>건축물대장(위반건축물 여부 · 용도 아파트 확인)</span>
+              </label>
+            
+              <label class="chk-item">
+                <input type="checkbox" data-chk="c3">
+                <span>HUG 반환보증 기준(특히 1층·저층은 KB 하위평균가×90%) 사전 조회</span>
+              </label>
+            
+              <label class="chk-item">
+                <input type="checkbox" data-chk="c4">
+                <span>평일 퇴근 시간대(18:30~21:00) 실제 주차 가능 여부 확인</span>
+              </label>
+            
+              <label class="chk-item">
+                <input type="checkbox" data-chk="c5">
+                <span>창문 열고 1공단 냄새 · 경부선 기차 소음 체감 확인</span>
+              </label>
+            
+              <label class="chk-item">
+                <input type="checkbox" data-chk="c6">
+                <span>탑층(17층·5층) 천장 누수·결로 / 1층 습기·방범·난방 확인</span>
+              </label>
+            
+              <label class="chk-item">
+                <input type="checkbox" data-chk="c7">
+                <span>전자계약 가능 여부 확인 (버팀목 금리 0.1%p 추가 인하)</span>
+              </label>
+            
+          </div>
+        </div>
+
+        <div class="check-card">
+          <h3 style="margin:0 0 8px;font-size:1.02rem">필수 임대차 특약 문구 (원클릭 복사)</h3>
+          
+            <div class="clause-box">
+              <div>
+                <div style="font-weight:800;font-size:0.8rem;color:var(--primary);margin-bottom:4px">특약 ① 권리관계 유지</div>
+                <div>임대인은 잔금일 익일까지 현재 등기사항증명서상 권리관계를 그대로 유지하며, 선순위 근저당·담보대출·압류 등 추가 권리를 설정하지 않는다.</div>
+              </div>
+              <button type="button" class="btn-copy" data-copy="임대인은 잔금일 익일까지 현재 등기사항증명서상 권리관계를 그대로 유지하며, 선순위 근저당·담보대출·압류 등 추가 권리를 설정하지 않는다.">복사</button>
+            </div>
+          
+            <div class="clause-box">
+              <div>
+                <div style="font-weight:800;font-size:0.8rem;color:var(--primary);margin-bottom:4px">특약 ② 버팀목·HUG 거절 시 무효 반환</div>
+                <div>임차인의 청년전용 버팀목 전세자금대출 또는 HUG 전세보증금반환보증이 목적물·임대인 사유(시세 미달, 위반건축물, 선순위 권리 등)로 거절될 경우 본 계약은 무효로 하고, 임대인은 계약금 전액을 즉시 반환한다.</div>
+              </div>
+              <button type="button" class="btn-copy" data-copy="임차인의 청년전용 버팀목 전세자금대출 또는 HUG 전세보증금반환보증이 목적물·임대인 사유(시세 미달, 위반건축물, 선순위 권리 등)로 거절될 경우 본 계약은 무효로 하고, 임대인은 계약금 전액을 즉시 반환한다.">복사</button>
+            </div>
+          
+            <div class="clause-box">
+              <div>
+                <div style="font-weight:800;font-size:0.8rem;color:var(--primary);margin-bottom:4px">특약 ③ 전입신고 · 확정일자 협조</div>
+                <div>임차인의 전입신고 및 확정일자 취득(구미시 청년 전·월세 이자지원 및 보증료 지원 신청 서류 포함)에 임대인은 적극 협조한다.</div>
+              </div>
+              <button type="button" class="btn-copy" data-copy="임차인의 전입신고 및 확정일자 취득(구미시 청년 전·월세 이자지원 및 보증료 지원 신청 서류 포함)에 임대인은 적극 협조한다.">복사</button>
+            </div>
+          
+          <div class="muted-small" id="copy-toast" aria-live="polite" style="margin-top:8px;min-height:1.2em;color:var(--safe);font-weight:700"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      데이터 기준일: <strong>2026년 12월 27일</strong> (네이버 부동산 · KB부동산 · 직방 · 당근부동산 실사 및 네이버 지도 자동차 길찾기 실측)<br>
+      ※ 매물 잔여 여부·시세·금리·지자체 예산 소진 현황은 수시 변동되므로 계약 직전 각 플랫폼 원문 및 은행·구미시 인구청년과(054-480-2523)에서 반드시 재확인하세요.
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal (Modern Web Guidance: native <dialog closedby="any">) -->
+  <dialog id="photo-lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lb-head">
+      <h2 id="lightbox-title">사진 보기</h2>
+      <button type="button" class="lb-close" id="lb-close-btn" aria-label="사진 닫기">닫기 ✕</button>
+    </div>
+    <div class="lb-stage">
+      <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="이전 사진">‹</button>
+      <img id="lb-img" src="" alt="">
+      <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="다음 사진">›</button>
+    </div>
+    <div class="lb-foot">
+      <span id="lb-caption"></span>
+      <span id="lb-counter"></span>
+    </div>
+  </dialog>
+
+  <script>
+    const DATA = {"listings":[{"rank":1,"articleNo":2670198372,"complexNo":"105757","complexKey":"samdo","title":"구미임은삼도뷰엔빌W 102동","complexName":"구미임은삼도뷰엔빌W","dong":"임은동","year":2015,"useDate":"2015.05.28 (12년차)","floor":"17/17층","isFirstFloor":false,"isTopFloor":true,"direction":"남동향","rooms":"3/2개","supplyArea":79.87,"supplyPyeong":24,"exclArea":59.96,"exclPyeong":"18.1","deposit":150000000,"depositLabel":"1억 5,000만 원","kbDeal":168500000,"kbFloor":150000000,"kbCeiling":171500000,"kbDate":"2026-12-21","rebDealText":"1억 6,600","ratio":89.02,"floorRatio":100,"recentSale":{"date":"2026-12-01","floor":12,"price":168000000},"loan":120000000,"self":30000000,"gumiSupportYr":1200000,"grossMo23":230000,"netMo23":130000,"maintAvgWon":152376,"maintAvgText":"15만 2,376원","maintSummerText":"17만 9,487원","maintWinterText":"14만 8,101원","driveTime":"6분","driveDist":"3.5km","driveMin":6,"moveIn":"2027년 02월 18일","confirmLine":"집주인확인매물 2026. 12. 24.","desc":"일조권,뷰 엄청 좋음. 내부 깔끔함. 27.2월입주","realtorName":"금공인중개사사무소","realtorPhone":"054-451-8949010-5248-3300","loanLine":null,"elevator":true,"naverUrl":"https://fin.land.naver.com/articles/2670198372","gallery":[{"src":"images/art_2670198372_1.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/art_2670198372_2.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/fp_105757_t1.jpg","label":"구미임은삼도뷰엔빌W 평면도","tag":"평면도"}]},{"rank":2,"articleNo":2667087258,"complexNo":"15573","complexKey":"boseong2","title":"보성황실타운2차 102동","complexName":"보성황실타운2차","dong":"사곡동","year":2001,"useDate":"2001.12.31 (25년차)","floor":"4/18층","isFirstFloor":false,"isTopFloor":false,"direction":"남향","rooms":"3/1개","supplyArea":78.73,"supplyPyeong":24,"exclArea":59.98,"exclPyeong":"18.1","deposit":100000000,"depositLabel":"1억원","kbDeal":120000000,"kbFloor":95000000,"kbCeiling":130000000,"kbDate":"2026-12-21","rebDealText":"1억 400","ratio":83.33,"floorRatio":105.26,"recentSale":{"date":"2026-12-10","floor":6,"price":130000000},"loan":80000000,"self":20000000,"gumiSupportYr":1200000,"grossMo23":153333,"netMo23":53333,"maintAvgWon":118773,"maintAvgText":"11만 8,773원","maintSummerText":"12만 7,868원","maintWinterText":"11만 7,558원","driveTime":"3분","driveDist":"1.3km","driveMin":3,"moveIn":"즉시입주 협의 가능","confirmLine":"집주인확인매물 2026. 12. 10.","desc":"일부수리되어집상태양호,중간라인,보증보험가입가능,즉시입주가능","realtorName":"화성공인중개사사무소","realtorPhone":"054-464-3801","loanLine":null,"elevator":true,"naverUrl":"https://fin.land.naver.com/articles/2667087258","gallery":[{"src":"images/cpx_15573_2.jpg","label":"보성황실타운2차 단지 외관","tag":"외관"},{"src":"images/dg_boseong2.webp","label":"보성황실타운2차 실매물 참고 사진 (당근부동산)","tag":"외관/참고"}]},{"rank":3,"articleNo":2669507137,"complexNo":"15573","complexKey":"boseong2","title":"보성황실타운2차 106동","complexName":"보성황실타운2차","dong":"사곡동","year":2001,"useDate":"2001.12.31 (25년차)","floor":"1/16층","isFirstFloor":true,"isTopFloor":false,"direction":"남향","rooms":"3/2개","supplyArea":107.97,"supplyPyeong":33,"exclArea":84.97,"exclPyeong":"25.7","deposit":135000000,"depositLabel":"1억 3,500만 원","kbDeal":160000000,"kbFloor":150000000,"kbCeiling":170000000,"kbDate":"2026-12-21","rebDealText":"1억 5,500","ratio":84.38,"floorRatio":90,"recentSale":{"date":"2026-12-12","floor":3,"price":120000000},"loan":108000000,"self":27000000,"gumiSupportYr":1200000,"grossMo23":207000,"netMo23":107000,"maintAvgWon":168268,"maintAvgText":"16만 8,268원","maintSummerText":"18만 1,154원","maintWinterText":"16만 6,547원","driveTime":"3분","driveDist":"1.3km","driveMin":3,"moveIn":"즉시입주","confirmLine":"집주인확인매물 2026. 12. 21.","desc":"1층이어도 일조권좋음,화장실씽크대수리,집상태께끗층간소음걱정없는1층즉시입주","realtorName":"은하수공인중개사사무소","realtorPhone":"054-464-3801","loanLine":null,"elevator":true,"naverUrl":"https://fin.land.naver.com/articles/2669507137","gallery":[{"src":"images/art_2669507137_1.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/art_2669507137_2.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/art_2669507137_3.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/cpx_15573_2.jpg","label":"보성황실타운2차 단지 외관","tag":"외관"},{"src":"images/dg_boseong2.webp","label":"보성황실타운2차 실매물 참고 사진 (당근부동산)","tag":"외관/참고"}]},{"rank":4,"articleNo":2668383942,"complexNo":"4236","complexKey":"hansol","title":"한솔 101동","complexName":"한솔","dong":"송정동","year":1996,"useDate":"1996.07.25 (31년차)","floor":"저/15층","isFirstFloor":false,"isTopFloor":false,"direction":"남향","rooms":"3/1개","supplyArea":76.75,"supplyPyeong":23,"exclArea":59.94,"exclPyeong":"18.1","deposit":70000000,"depositLabel":"7,000만 원","kbDeal":85000000,"kbFloor":72500000,"kbCeiling":90000000,"kbDate":"2026-12-21","rebDealText":"7,650","ratio":82.35,"floorRatio":96.55,"recentSale":{"date":"2026-12-08","floor":7,"price":80500000},"loan":56000000,"self":14000000,"gumiSupportYr":1120000,"grossMo23":107333,"netMo23":14000,"maintAvgWon":95056,"maintAvgText":"9만 5,056원","maintSummerText":"9만 5,514원","maintWinterText":"9만 4,115원","driveTime":"6분","driveDist":"3.5km","driveMin":6,"moveIn":"2027년 01월 17일 협의 가능","confirmLine":"일반 등록 매물","desc":"남향 조망권나옴, 로얄층, 입주협의 등록 2026. 12. 16.","realtorName":"우미린센트럴부동산중개법인주식회사","realtorPhone":"054-451-4756","loanLine":null,"elevator":true,"naverUrl":"https://fin.land.naver.com/articles/2668383942","gallery":[]},{"rank":5,"articleNo":2666628150,"complexNo":"15593","complexKey":"daedong","title":"대동타운 1동","complexName":"대동타운","dong":"임은동","year":1994,"useDate":"1994.03.30 (33년차)","floor":"2/18층","isFirstFloor":false,"isTopFloor":false,"direction":"남향","rooms":"2/1개","supplyArea":87.85,"supplyPyeong":27,"exclArea":59.96,"exclPyeong":"18.1","deposit":40000000,"depositLabel":"4,000만 원","kbDeal":54000000,"kbFloor":49000000,"kbCeiling":57000000,"kbDate":"2026-12-21","rebDealText":"4,750","ratio":74.07,"floorRatio":81.63,"recentSale":{"date":"2026-10-27","floor":10,"price":45000000},"loan":32000000,"self":8000000,"gumiSupportYr":640000,"grossMo23":61333,"netMo23":8000,"maintAvgWon":86590,"maintAvgText":"8만 6,590원","maintSummerText":"8만 5,623원","maintWinterText":"8만 7,731원","driveTime":"7분","driveDist":"3.9km","driveMin":7,"moveIn":"즉시입주","confirmLine":"일반 등록 매물","desc":"귀한전세매물,강화마루,화장실수리됨 등록 2026. 12. 08.","realtorName":"임오 공인중개사","realtorPhone":"054-462-1376","loanLine":null,"elevator":true,"naverUrl":"https://fin.land.naver.com/articles/2666628150","gallery":[]},{"rank":6,"articleNo":2670081061,"complexNo":"15551","complexKey":"haengbok","title":"행복 101동","complexName":"행복","dong":"공단동","year":1993,"useDate":"1993.06.24 (34년차)","floor":"6/15층","isFirstFloor":false,"isTopFloor":false,"direction":"동향","rooms":"2/1개","supplyArea":66.69,"supplyPyeong":20,"exclArea":49.55,"exclPyeong":"15.0","deposit":35000000,"depositLabel":"3,500만 원","kbDeal":43000000,"kbFloor":28000000,"kbCeiling":48000000,"kbDate":"2026-12-21","rebDealText":"3,950","ratio":81.4,"floorRatio":125,"recentSale":{"date":"2026-08-29","floor":5,"price":28000000},"loan":28000000,"self":7000000,"gumiSupportYr":560000,"grossMo23":53667,"netMo23":7000,"maintAvgWon":78309,"maintAvgText":"7만 8,309원","maintSummerText":"7만 6,726원","maintWinterText":"8만 3,950원","driveTime":"9분","driveDist":"4.3km","driveMin":9,"moveIn":"즉시입주","confirmLine":"집주인확인매물 2026. 12. 24.","desc":"전세권1순위보장,집상태좋음","realtorName":"경희공인중개사사무소","realtorPhone":"054-464-3555","loanLine":null,"elevator":true,"naverUrl":"https://fin.land.naver.com/articles/2670081061","gallery":[{"src":"images/cpx_15551_1.jpg","label":"행복 단지 외관","tag":"외관"}]},{"rank":7,"articleNo":2666294198,"complexNo":"4223","complexKey":"royal","title":"로얄타운 103동","complexName":"로얄타운","dong":"송정동","year":1990,"useDate":"1990.05.10 (37년차)","floor":"2/5층","isFirstFloor":false,"isTopFloor":false,"direction":"남향","rooms":"2/1개","supplyArea":49.83,"supplyPyeong":15,"exclArea":40.73,"exclPyeong":"12.3","deposit":40000000,"depositLabel":"4,000만 원","kbDeal":65000000,"kbFloor":57000000,"kbCeiling":70000000,"kbDate":"2026-12-21","rebDealText":"6,000","ratio":61.54,"floorRatio":70.18,"recentSale":{"date":"2026-08-27","floor":1,"price":45000000},"loan":32000000,"self":8000000,"gumiSupportYr":640000,"grossMo23":61333,"netMo23":8000,"maintAvgWon":47750,"maintAvgText":"4만 7,750원","maintSummerText":"4만 7,287원","maintWinterText":"4만 8,592원","driveTime":"8분","driveDist":"3.2km","driveMin":8,"moveIn":"즉시입주 협의 가능","confirmLine":"확인매물 2026. 12. 07.","desc":"샤시외전체올리모델링되어깨끗,로얄층2층.보증보험가입가능.안전한전세.","realtorName":"이정희공인중개사사무소","realtorPhone":"054-451-0137","loanLine":null,"elevator":false,"naverUrl":"https://fin.land.naver.com/articles/2666294198","gallery":[{"src":"images/art_2669251823_1.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_2.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_3.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_5.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"}]},{"rank":8,"articleNo":2669167081,"complexNo":"4223","complexKey":"royal","title":"로얄타운 101동","complexName":"로얄타운","dong":"송정동","year":1990,"useDate":"1990.05.10 (37년차)","floor":"5/5층","isFirstFloor":false,"isTopFloor":true,"direction":"남서향","rooms":"2/1개","supplyArea":60.23,"supplyPyeong":18,"exclArea":50.36,"exclPyeong":"15.2","deposit":55000000,"depositLabel":"5,500만 원","kbDeal":83000000,"kbFloor":75000000,"kbCeiling":88000000,"kbDate":"2026-12-21","rebDealText":"8,300","ratio":66.27,"floorRatio":73.33,"recentSale":{"date":"2026-11-30","floor":5,"price":60000000},"loan":44000000,"self":11000000,"gumiSupportYr":880000,"grossMo23":84333,"netMo23":11000,"maintAvgWon":59040,"maintAvgText":"5만 9,040원","maintSummerText":"5만 8,468원","maintWinterText":"6만 82원","driveTime":"8분","driveDist":"3.2km","driveMin":8,"moveIn":"즉시입주","confirmLine":"집주인확인매물 2026. 12. 19.","desc":"즉시입주 l 외부샤시포함올수리된깨끗한집","realtorName":"부자공인중개사사무소","realtorPhone":"054-451-0137","loanLine":null,"elevator":false,"naverUrl":"https://fin.land.naver.com/articles/2669167081","gallery":[{"src":"images/art_2669251823_1.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_2.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_3.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_5.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"}]},{"rank":9,"articleNo":2665219878,"complexNo":"4232","complexKey":"woobang1","title":"우방1차 1동","complexName":"우방1차","dong":"송정동","year":1988,"useDate":"1988.07.29 (39년차)","floor":"5/5층","isFirstFloor":false,"isTopFloor":true,"direction":"남향","rooms":"3/1개","supplyArea":91.12,"supplyPyeong":28,"exclArea":78.18,"exclPyeong":"23.6","deposit":95000000,"depositLabel":"9,500만 원","kbDeal":155000000,"kbFloor":145000000,"kbCeiling":165000000,"kbDate":"2026-12-21","rebDealText":"1억 2,750","ratio":61.29,"floorRatio":65.52,"recentSale":{"date":"2026-08-31","floor":1,"price":154500000},"loan":76000000,"self":19000000,"gumiSupportYr":1200000,"grossMo23":145667,"netMo23":45667,"maintAvgWon":76387,"maintAvgText":"7만 6,387원","maintSummerText":"7만 8,869원","maintWinterText":"7만 7,856원","driveTime":"5분","driveDist":"2.6km","driveMin":5,"moveIn":"2027년 01월 09일 협의 가능","confirmLine":"일반 등록 매물","desc":"깨끗함 대출없음 도배장판해드림 등록 2026. 12. 01.","realtorName":"금나무공인중개사사무소","realtorPhone":"054-455-3860","loanLine":"없음","elevator":false,"naverUrl":"https://fin.land.naver.com/articles/2665219878","gallery":[]},{"rank":10,"articleNo":2669667720,"complexNo":"4232","complexKey":"woobang1","title":"우방1차 6동","complexName":"우방1차","dong":"송정동","year":1988,"useDate":"1988.07.29 (39년차)","floor":"3/5층","isFirstFloor":false,"isTopFloor":false,"direction":"남향","rooms":"3/1개","supplyArea":78.43,"supplyPyeong":24,"exclArea":66.01,"exclPyeong":"20.0","deposit":90000000,"depositLabel":"9,000만 원","kbDeal":120000000,"kbFloor":110000000,"kbCeiling":130000000,"kbDate":"2026-12-21","rebDealText":"1억 250","ratio":75,"floorRatio":81.82,"recentSale":{"date":"2026-10-16","floor":4,"price":90000000},"loan":72000000,"self":18000000,"gumiSupportYr":1200000,"grossMo23":138000,"netMo23":38000,"maintAvgWon":64496,"maintAvgText":"6만 4,496원","maintSummerText":"6만 6,592원","maintWinterText":"6만 5,737원","driveTime":"5분","driveDist":"2.6km","driveMin":5,"moveIn":"2026년 12월 29일","confirmLine":"집주인확인매물 2026. 12. 22.","desc":"샤시교체,한샘씽크대,욕실교체,내부 올수리함 ,앞동,로얄층,일조권좋음","realtorName":"신길공인중개사사무소","realtorPhone":"054-455-3860","loanLine":null,"elevator":false,"naverUrl":"https://fin.land.naver.com/articles/2669667720","gallery":[]}],"complexCards":[{"complexNo":"4223","key":"royal","name":"로얄타운","dong":"송정동","addr":"경북 구미시 송정동 40 (송원동로 35)","year":1990,"useDate":"1990.05.10 (37년차)","households":350,"builder":"대우건설","elevator":false,"elevatorText":"없음 (5층 저층 · 계단 이동)","parkingText":"198대 (세대당 0.56대 · 지하주차장 없음)","parkingScore":"취약","sagokStation":"자차 약 9분 (동아백화점·시청 앞)","smellRisk":"보통(간헐)","smellNote":"송정동 원도심 위치, 풍향에 따라 간헐적 냄새 영향 가능","pros":["전세가율 61.54%~66.27%로 최상위 안전성 + 월 관리비 4.7~5.9만 원 초저비용","103동 2층(4,000만)은 ‘샷시 외 올리모델링·보증보험가입가능·안전한전세’ 명시","101동 5층(5,500만)은 집주인확인 + 외부샷시 포함 올수리 + KB 일반가 8,300만(kbland 교차 검증 완료)"],"cons":["엘리베이터 없음 (5층은 장보기·택배·이사 시 체력 부담, 103동 2층 추천)","지하주차장 없음 (세대당 0.56대, 야간 주차 어려움)","1990년식 노후 방음·분리수거 환경 아쉬움 (내부 올수리 여부 중요)"],"daangnSummary":"살아본 후기 4건: “동아백화점·시청 관공서 앞, 산책로·식당 많음” / “지하주차장 없음, 방음·노후화·주차 아쉽”.","naverOwnPost":null,"drive":{"time":"8분","dist":"3.2km","min":8},"zigbangRating":4,"zigbangUrl":"https://www.zigbang.com/home/apt/danjis/6935","zigbangReviews":[{"status":"2013년까지 거주","text":"버스노선도 다양하고 내부시설도 살기 좋은데 주변환경이 쾌적하지는않아 조금ㅊ그렇습니다 그치만 다른곳보다는 살기좋네요 대중교통 이용하기가 편하고 역세권이라 지하철타기도 쉬우며, 자가용보다는 버스를 이용하는 편입니다. 도보로도 아주 가깝습니다.감사합니다 배차간격도 짧아요 청소도 제대로 안되어잇고, 사람들이 드나드지않으니 이거원ㅊ살수가 있어야죠 공원은 많지만 주변 아파트보다 장을 보기 편합니다 경비아저씨께서 청소를 말끔히 해주시니 이토록 편할수가 없네요ㅎㅎㅎㅎ너뮤…"}],"daangnUrl":"https://realty.daangn.com/complexes/17375843?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D","listings":[{"rank":7,"articleNo":2666294198,"complexNo":"4223","complexKey":"royal","title":"로얄타운 103동","complexName":"로얄타운","dong":"송정동","year":1990,"useDate":"1990.05.10 (37년차)","floor":"2/5층","isFirstFloor":false,"isTopFloor":false,"direction":"남향","rooms":"2/1개","supplyArea":49.83,"supplyPyeong":15,"exclArea":40.73,"exclPyeong":"12.3","deposit":40000000,"depositLabel":"4,000만 원","kbDeal":65000000,"kbFloor":57000000,"kbCeiling":70000000,"kbDate":"2026-12-21","rebDealText":"6,000","ratio":61.54,"floorRatio":70.18,"recentSale":{"date":"2026-08-27","floor":1,"price":45000000},"loan":32000000,"self":8000000,"gumiSupportYr":640000,"grossMo23":61333,"netMo23":8000,"maintAvgWon":47750,"maintAvgText":"4만 7,750원","maintSummerText":"4만 7,287원","maintWinterText":"4만 8,592원","driveTime":"8분","driveDist":"3.2km","driveMin":8,"moveIn":"즉시입주 협의 가능","confirmLine":"확인매물 2026. 12. 07.","desc":"샤시외전체올리모델링되어깨끗,로얄층2층.보증보험가입가능.안전한전세.","realtorName":"이정희공인중개사사무소","realtorPhone":"054-451-0137","loanLine":null,"elevator":false,"naverUrl":"https://fin.land.naver.com/articles/2666294198","gallery":[{"src":"images/art_2669251823_1.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_2.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_3.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_5.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"}]},{"rank":8,"articleNo":2669167081,"complexNo":"4223","complexKey":"royal","title":"로얄타운 101동","complexName":"로얄타운","dong":"송정동","year":1990,"useDate":"1990.05.10 (37년차)","floor":"5/5층","isFirstFloor":false,"isTopFloor":true,"direction":"남서향","rooms":"2/1개","supplyArea":60.23,"supplyPyeong":18,"exclArea":50.36,"exclPyeong":"15.2","deposit":55000000,"depositLabel":"5,500만 원","kbDeal":83000000,"kbFloor":75000000,"kbCeiling":88000000,"kbDate":"2026-12-21","rebDealText":"8,300","ratio":66.27,"floorRatio":73.33,"recentSale":{"date":"2026-11-30","floor":5,"price":60000000},"loan":44000000,"self":11000000,"gumiSupportYr":880000,"grossMo23":84333,"netMo23":11000,"maintAvgWon":59040,"maintAvgText":"5만 9,040원","maintSummerText":"5만 8,468원","maintWinterText":"6만 82원","driveTime":"8분","driveDist":"3.2km","driveMin":8,"moveIn":"즉시입주","confirmLine":"집주인확인매물 2026. 12. 19.","desc":"즉시입주 l 외부샤시포함올수리된깨끗한집","realtorName":"부자공인중개사사무소","realtorPhone":"054-451-0137","loanLine":null,"elevator":false,"naverUrl":"https://fin.land.naver.com/articles/2669167081","gallery":[{"src":"images/art_2669251823_1.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_2.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_3.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_5.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"}]}],"gallery":[{"src":"images/art_2669251823_1.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_2.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_3.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"},{"src":"images/art_2669251823_5.jpg","label":"동일 단지(로얄타운 101동) 내부 참고 사진","tag":"참고"}],"hasInterior":false},{"complexNo":"4232","key":"woobang1","name":"우방1차","dong":"송정동","addr":"경북 구미시 송정동 455-1","year":1988,"useDate":"1988.07.29 (39년차)","households":580,"builder":"우방건설(주)","elevator":false,"elevatorText":"없음 (5층 저층 · 계단 이동)","parkingText":"207대 (세대당 0.35~0.36대 · 지상 위주)","parkingScore":"매우 취약","sagokStation":"자차 약 7분 (구미IC 차로 4분)","smellRisk":"보통(간헐)","smellNote":"기차 소음과 간헐적 공단 방향 바람에 따른 냄새 후기 참고","pros":["전세가율 61.29%(1동)~75.00%(6동) 매우 안전, 사곡고 자차 5분(2.6km)","1동 5층(9,500만)은 네이버 상세 필드 융자금 ‘없음’ 명시 + 도배·장판 제공","6동 3층(9,000만)은 집주인확인 + 샷시·한샘싱크대·욕실 올수리, 동아백화점 도보 5분"],"cons":["엘리베이터 없음 (특히 1동 5층은 계단 5층·여름 더위 필수 체크)","세대당 주차 0.35대(매우 부족) — 자차 출퇴근 교사라면 실제 퇴근 시간대 주차 확인 필수!","1988년식 재건축 관심 있으나 아직 초기 논의 단계 (단기 전세 거주엔 큰 무리 없음)"],"daangnSummary":"직방 평점 4.0(리뷰 5건): “구미IC 4분·동아백화점 도보 5분·교통 최고, 5층은 층간소음 없음” / “5층 여름 매우 더움, 주차 협소, 기차 소음”.","naverOwnPost":"토론글: “재개발 안전진단 받았나요” (2년 전, 댓글 0 — 공식 정비구역 지정 전 초기 단계)","drive":{"time":"5분","dist":"2.6km","min":5},"zigbangRating":4,"zigbangUrl":"https://www.zigbang.com/home/apt/danjis/2224","zigbangReviews":[{"status":"현재 거주 중","text":"일단 가까이에 관공서들이 다 있어서 편리하고 가족끼리 외식하기에도 가까운거리에 음식점들이 많고 교통,주변환경들이 너무 편리하고 편의성이 좋다 이러한점을 통틀어서 추천한다 일단 거리상으로 5분이내에 버스정류장이 있어 교통이 편리하고 자가용이용에도 그렇게 불편한점은없다 일단 아파트 단지안에 편의점이있어 편리하고 5분이내에 중형마트가 있어서 정말 편리하고 정육점부터 시작하여 주변에 끼니를 해결할수있는곳이 많이 충분함 택배같은경우 관리가 잘되는것같아 정말 편하고 …"},{"status":"현재 거주 중","text":"가까이 관공서가자리해있어 편리하고 안전한느낌이들고 공장하나없기에 공기도 나쁘지않다,오랫동아살아온집이라정이든것도있지만 송정동으로이사를온다면 오라고추천하고싶을만큼 좋은곳이다, 높지도 내리막도아닌곳에위치하고있고,조금만걸어가면 여러가지편의시살도앖는거없이다있는곳이기에 별다섯개@ 단지안하고 단지바로앞도로는 좁지만, 백미터도안가서 바로 큰사거리를끼고잇어서 불편하지않고,그사거리에 버스정류장도있기때문에 자가용이없아도 출퇴근이편하고좋다, 오부도안걸리는거리에 ic도있어서구미안…"},{"status":"현재 거주 중","text":"집 주변에 편의시설이 가깝고 많아서 편하고 교통도 좋은 편이다 집 주변에 버스정류장이 많고 택시가 잘 다닌다 배차간격도 짧다 집 앞에 4거리가 있어서 다니기에 편하다 아파트 내에 편의점 있고 백화점 대형마트 5분 거리, 집 근처에 공원 시민운동장 산책로 다 있음 택배보관이 좋다 낯선 사람은 많이 다니는 거 같아서 가끔 무섭긴 하다. 5층이라 매우 덥다 에어컨은 필수다 꼭대기층이라 층간소음은 없다"},{"status":"2016년까지 거주","text":"소형마트 편의점 백화점 주변에 있어 생활에 편리하고 교통도 좋은 편이다 걸어서 5분 내 버스정류장 4개가 있고 아파트를 빠져나가자마자 큰 도로가 나와 차가 밀리지 않는다 차를 타고 4분 거리에 구미톨게이트가 있어 시외로 나가기에도 편리하다 동아백화점 문화예술회관 시민운동장 15분 이내 거리 소형마트도 주위에 2개가 있고 단지 내에 편의점도 있다 택배도 잘 관리하고 매주 계단 청소도 하는 거 같다 경비아저씨들 친절하시다 여름에 해가 조금 길게 들어와서 조금 …"},{"status":"2014년까지 거주","text":"교통뿐만 아니라 주변여건 좋음 기차소음만 빼고 만족. 출퇴근 교통 원활하고 초등학교와 중학교 도보 통학 가능하고 문화 예술회관과 백화점 인접으로 주거환경이 좋은 편임. 고속도로 톨게이트 가깝고 버스가 바로 단지 앞에 다니고 출퇴근 시 교통 원활함. 배차간격은 10분 단위로 있고 은행과 백화점 문화예술회관 시청 경찰서 등 도보로 가능함 백화점 도보 5분 거리 주변 마트 1분 거리 우리은행과 문화예술회관 인접 계단식 4충 건물이라 운동이 됨. 엘리베이터가 없어…"}],"daangnUrl":"https://realty.daangn.com/complexes/17375880?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D","listings":[{"rank":9,"articleNo":2665219878,"complexNo":"4232","complexKey":"woobang1","title":"우방1차 1동","complexName":"우방1차","dong":"송정동","year":1988,"useDate":"1988.07.29 (39년차)","floor":"5/5층","isFirstFloor":false,"isTopFloor":true,"direction":"남향","rooms":"3/1개","supplyArea":91.12,"supplyPyeong":28,"exclArea":78.18,"exclPyeong":"23.6","deposit":95000000,"depositLabel":"9,500만 원","kbDeal":155000000,"kbFloor":145000000,"kbCeiling":165000000,"kbDate":"2026-12-21","rebDealText":"1억 2,750","ratio":61.29,"floorRatio":65.52,"recentSale":{"date":"2026-08-31","floor":1,"price":154500000},"loan":76000000,"self":19000000,"gumiSupportYr":1200000,"grossMo23":145667,"netMo23":45667,"maintAvgWon":76387,"maintAvgText":"7만 6,387원","maintSummerText":"7만 8,869원","maintWinterText":"7만 7,856원","driveTime":"5분","driveDist":"2.6km","driveMin":5,"moveIn":"2027년 01월 09일 협의 가능","confirmLine":"일반 등록 매물","desc":"깨끗함 대출없음 도배장판해드림 등록 2026. 12. 01.","realtorName":"금나무공인중개사사무소","realtorPhone":"054-455-3860","loanLine":"없음","elevator":false,"naverUrl":"https://fin.land.naver.com/articles/2665219878","gallery":[]},{"rank":10,"articleNo":2669667720,"complexNo":"4232","complexKey":"woobang1","title":"우방1차 6동","complexName":"우방1차","dong":"송정동","year":1988,"useDate":"1988.07.29 (39년차)","floor":"3/5층","isFirstFloor":false,"isTopFloor":false,"direction":"남향","rooms":"3/1개","supplyArea":78.43,"supplyPyeong":24,"exclArea":66.01,"exclPyeong":"20.0","deposit":90000000,"depositLabel":"9,000만 원","kbDeal":120000000,"kbFloor":110000000,"kbCeiling":130000000,"kbDate":"2026-12-21","rebDealText":"1억 250","ratio":75,"floorRatio":81.82,"recentSale":{"date":"2026-10-16","floor":4,"price":90000000},"loan":72000000,"self":18000000,"gumiSupportYr":1200000,"grossMo23":138000,"netMo23":38000,"maintAvgWon":64496,"maintAvgText":"6만 4,496원","maintSummerText":"6만 6,592원","maintWinterText":"6만 5,737원","driveTime":"5분","driveDist":"2.6km","driveMin":5,"moveIn":"2026년 12월 29일","confirmLine":"집주인확인매물 2026. 12. 22.","desc":"샤시교체,한샘씽크대,욕실교체,내부 올수리함 ,앞동,로얄층,일조권좋음","realtorName":"신길공인중개사사무소","realtorPhone":"054-455-3860","loanLine":null,"elevator":false,"naverUrl":"https://fin.land.naver.com/articles/2669667720","gallery":[]}],"gallery":[],"hasInterior":false},{"complexNo":"4236","key":"hansol","name":"한솔","dong":"송정동","addr":"경북 구미시 송정동 38 (박정희로 545)","year":1996,"useDate":"1996.07.25 (31년차)","households":300,"builder":"신림종합건설","elevator":true,"elevatorText":"있음 (15층 계단식)","parkingText":"194대 (세대당 0.65대 · 최근 주차장 정비)","parkingScore":"다소 부족","sagokStation":"자차 약 7~8분 (구미역·터미널 인접)","smellRisk":"보통(간헐)","smellNote":"복개천·시청 인근으로 바람 방향에 따라 간헐적으로 공단 냄새 체감 후기","pros":["직방 거주민 평점 최고(4.7/5.0) — 시청·경찰서·차병원·구미역·터미널·마트 올인원","왕복 4차로 진입 편리, 최근 주차장 공사 정비 완료, 월 평균 관리비 약 9.5만 원","구미시 이자지원 반영 시 예상 월 이자 약 1.4만 원 수준"],"cons":["경부선 철길 인접으로 기차 소음 있음 (예민하면 창문 열고 확인 필수)","한국부동산원 시세(7,650만) 대비 91.5% — KB시세(8,500만=82.35%) 적용 여부 확인","매물 표기는 ‘저층’이나 설명엔 ‘로얄층’ — 정확한 층수·1층 여부(하위평균가) 확인"],"daangnSummary":"살아본 후기 12건: “주차장 공사 후 깔끔, 구미역·터미널·복개천 가깝고 치안 양호” / “기차 소리 다소 들림(적응 시 무난), 약간의 층간소음”.","naverOwnPost":null,"drive":{"time":"6분","dist":"3.5km","min":6},"zigbangRating":4.7,"zigbangUrl":"https://www.zigbang.com/home/apt/danjis/9429","zigbangReviews":[{"status":"현재 거주 중","text":"주변환경은 구미에서 손꼽 힐 만하다고 봅니다. 구미역,차병원,우체국,시청,경찰서,은행,증권사,시민운동장,대형마트,고속도로ic,금오산....등등 주변에 다 끼고 있어요 버스승강장은 3~5분거리에 있으며 버스가 많이다녀요. 시청후문과 철길 건너 강남병원 쪽 버스정류장이 있습니다. 출퇴근 차도 막히지 않아요 왕복 4차로에  아파트 진입로가 있어서 아파트 진입이 정말 좋아요 이마트.롯데마트.홈플러스 3사가 자가용 5분거리에 위치하고있으며  고속도로IC도 5분안에 …"},{"status":"2016년까지 거주","text":"인근에 모든편의시설 교통시설 다 갖춤 기차소리 예민하지 않으면 최상조건임 구미시청 뒤라서 모든버스가 다 있음 구미 전지역 20분내로 다님 IC인근 마트인근 구미역인근 시내인근 편리함 단지내 상가이용편리 94년도 아파트라 보통 기차길 북쪽이라 소음이 있음 평수가 넓게 잘빠지고 가성비 굿 남항에 금오산뷰 기차소리 이외 모두 좋음"},{"status":"현재 거주 중","text":"집앞 작은마트.미용실.세탁소.치킨집.시청.동사무소 등등 너무 좋아용! 도보 약5분거리에 시청후문에 버스 정류장도 있고 출.퇴근 시간은 어디곳이나 다 차가막히니 불편함점은 없어용 근처처에 시청.동사무소.소방서.아파트 관리해주시는 경비아저씨분들이 꽃도 심어주셔서 봄.가을 되면 알록달록 아파트도 이쁘고 유흥가가 없어서 아이들과 함께 살기 너무좋아용 아파트 흡연구역도 따로있어 아이들 보기에도 좋고 무인 택배실에 카메라도 달려있고 봄.가을엔 단지에 꽃들을 심어 놓으…"}],"daangnUrl":"https://realty.daangn.com/complexes/17375964?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D","listings":[{"rank":4,"articleNo":2668383942,"complexNo":"4236","complexKey":"hansol","title":"한솔 101동","complexName":"한솔","dong":"송정동","year":1996,"useDate":"1996.07.25 (31년차)","floor":"저/15층","isFirstFloor":false,"isTopFloor":false,"direction":"남향","rooms":"3/1개","supplyArea":76.75,"supplyPyeong":23,"exclArea":59.94,"exclPyeong":"18.1","deposit":70000000,"depositLabel":"7,000만 원","kbDeal":85000000,"kbFloor":72500000,"kbCeiling":90000000,"kbDate":"2026-12-21","rebDealText":"7,650","ratio":82.35,"floorRatio":96.55,"recentSale":{"date":"2026-12-08","floor":7,"price":80500000},"loan":56000000,"self":14000000,"gumiSupportYr":1120000,"grossMo23":107333,"netMo23":14000,"maintAvgWon":95056,"maintAvgText":"9만 5,056원","maintSummerText":"9만 5,514원","maintWinterText":"9만 4,115원","driveTime":"6분","driveDist":"3.5km","driveMin":6,"moveIn":"2027년 01월 17일 협의 가능","confirmLine":"일반 등록 매물","desc":"남향 조망권나옴, 로얄층, 입주협의 등록 2026. 12. 16.","realtorName":"우미린센트럴부동산중개법인주식회사","realtorPhone":"054-451-4756","loanLine":null,"elevator":true,"naverUrl":"https://fin.land.naver.com/articles/2668383942","gallery":[]}],"gallery":[],"hasInterior":false},{"complexNo":"15551","key":"haengbok","name":"행복","dong":"공단동","addr":"경북 구미시 공단동 114-4 (수출대로3길 68-27)","year":1993,"useDate":"1993.06.24 (34년차)","households":279,"builder":"미광주택","elevator":true,"elevatorText":"있음 (15층 · 넓은 편)","parkingText":"230대 (세대당 0.82대)","parkingScore":"보통","sagokStation":"자차 약 10분","smellRisk":"높음(주의)","smellNote":"1공단 바로 인접 공단동 위치로 악취 민감자는 반드시 환기 시 냄새 확인 권장","pros":["최저 보증금 3,500만(자기자금 700만), 지원 후 월 이자 약 0.7만 원","집주인확인(26.12.24) + ‘전세권 1순위 보장’ 명시, 단지 내 편의점·넓은 승강기","비산초 인접·경비실 관리 양호, 월 관리비 약 7.8만 원"],"cons":["최근 5층 매매 실거래(2,800만, 26.08.29)가 전세가(3,500만)보다 낮음 → 역전세 주의!","옆집 생활소음·환기(냄새 배출) 아쉽다는 후기 및 공단동 악취 영향권","같은 단지 중층(4,800만)은 전세가율 111.6%로 탈락 — 반드시 6층 3,500만 매물만 검토"],"daangnSummary":"살아본 후기 6건: “오래됐지만 조용·청결 관리 잘 됨, 엘리베이터 넓고 단지 내 편의점 편리” / “옆집 소리 들림, 환기 다소 아쉽”.","naverOwnPost":null,"drive":{"time":"9분","dist":"4.3km","min":9},"zigbangRating":3.7,"zigbangUrl":"https://www.zigbang.com/home/apt/danjis/9288","zigbangReviews":[{"status":"현재 거주 중","text":"오래된 아파트지만 말했듯 관리가 잘 되어 있고 생활 편의시설도 가까워 살기 괜찮습니다. 조용한 분위기에 큰 불편함이 없어 전반적으로 무난해서 추천할 만합니다. 대중교통 이용 시 도보로 이동 가능한 거리에 정류장이 있어 접근성이 좋습니다. 전반적으로 이동에 큰 불편함은 없고 일상생활하기에 무난한 교통 여건입니다. 아파트 바로 앞에 편의점이 있어 이용하기 편하고, 도보 3~5분 거리에는 동네 마트들이 모여 있어 장보기도 수월한 편입니다. 롯데마트도 천천히 걸으…"},{"status":"현재 거주 중","text":"근처에 가게와,편리시설, 문화시설들이 정말 가까이 있고 몇걸음만 걸으면 있어서 정말 편하고 집도 넓고 깨끗하고 교통편도 정말 잘 되어 있는 편이어서 학교갈때 걱정은 하지 않아 정말 편리해서 추천한다 버스는 걸어서 한 3분?5분 정도면 갈수있고 택시정류장도 근처에 있어서 교통은 편리한거 같고 구미역은 조금 멀리있어 버스를 이용해야 한다. 바로 앞에 중형 마트가 있고 왼쪽 골목에는 미용실,빵집3개,정육점도 있고 중형마트 가기 전에 편의점도 있고 뒷쪽에는 카페와…"},{"status":"현재 거주 중","text":"가까이에 마트 학교 교통이 편리해서 살기 좋으나 평수가 작고 오래된 아파트인지라 아이들 있는 부부들이 오래 살기에는 좀 그런 거 같다 어르신들이나 신혼부부가 살기에는 딱 인듯하다 관리도 잘되고 아파트 안에 행사도 가끔씩 잘 이뤄지고 평수만 넓게 더 잘 나왔으면 계속 살고 싶다 시내로 나가는 버스들이 거의 대부분 거쳐가는 곳이라 버스 타는 대중교통 이용이 편해요 시외버스 거점도 근처 있어 어떤 동네든 갈 수 있는 편의가 좋아요 공단지역이긴 하지만 대형마트가 …"}],"daangnUrl":"https://realty.daangn.com/complexes/17370731?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D","listings":[{"rank":6,"articleNo":2670081061,"complexNo":"15551","complexKey":"haengbok","title":"행복 101동","complexName":"행복","dong":"공단동","year":1993,"useDate":"1993.06.24 (34년차)","floor":"6/15층","isFirstFloor":false,"isTopFloor":false,"direction":"동향","rooms":"2/1개","supplyArea":66.69,"supplyPyeong":20,"exclArea":49.55,"exclPyeong":"15.0","deposit":35000000,"depositLabel":"3,500만 원","kbDeal":43000000,"kbFloor":28000000,"kbCeiling":48000000,"kbDate":"2026-12-21","rebDealText":"3,950","ratio":81.4,"floorRatio":125,"recentSale":{"date":"2026-08-29","floor":5,"price":28000000},"loan":28000000,"self":7000000,"gumiSupportYr":560000,"grossMo23":53667,"netMo23":7000,"maintAvgWon":78309,"maintAvgText":"7만 8,309원","maintSummerText":"7만 6,726원","maintWinterText":"8만 3,950원","driveTime":"9분","driveDist":"4.3km","driveMin":9,"moveIn":"즉시입주","confirmLine":"집주인확인매물 2026. 12. 24.","desc":"전세권1순위보장,집상태좋음","realtorName":"경희공인중개사사무소","realtorPhone":"054-464-3555","loanLine":null,"elevator":true,"naverUrl":"https://fin.land.naver.com/articles/2670081061","gallery":[{"src":"images/cpx_15551_1.jpg","label":"행복 단지 외관","tag":"외관"}]}],"gallery":[{"src":"images/cpx_15551_1.jpg","label":"행복 단지 외관","tag":"외관"}],"hasInterior":false},{"complexNo":"15573","key":"boseong2","name":"보성황실타운2차","dong":"사곡동","addr":"경북 구미시 사곡동 656-9 (상사동로28길 11)","year":2001,"useDate":"2001.12.31 (25년차)","households":581,"builder":"(주)보성","elevator":true,"elevatorText":"있음 (16~18층 계단식)","parkingText":"589대 (세대당 1.01대 · 지하2~4층, 실외 이동)","parkingScore":"보통","sagokStation":"대경선 사곡역 도보 4분 (최고 역세권)","smellRisk":"보통(간헐)","smellNote":"1공단·광평천 인근 벨트라 풍향·기압에 따라 간헐적 냄새 민원 이력 있음","pros":["사곡고까지 자차 단 3분(1.3km) + 대경선 사곡역 도보 4분(동대구 약 35~40분)","정남향·넓은 동간 거리, 홈플러스·구미IC·사곡동 상권 인접으로 생활 동선 최상","102동 4층(1억)은 ‘보증보험가입가능’ 명시 및 KB 전세가율 83.33%"],"cons":["지하주차장(2~4층)이 아파트 출입구와 바로 연결되지 않는 동이 있어 실외 이동 불편","오후 6시 이후 주차 자리 부족, 구축이라 단열·우풍 다소 아쉬움","106동 1층(1억 3,500만)은 HUG 심사 시 KB 하위평균가(1.5억)×90%=1.35억 턱걸이 주의!"],"daangnSummary":"살아본 후기 22건: “사곡역 도보 4분, 모든 지역 10분 내 이동, 정남향 바람 잘 통함” / “오후 6시 이후 주차 어렵고 지하주차장 걸어 올라오기 힘듦, 단열 다소 아쉽”.","naverOwnPost":null,"drive":{"time":"3분","dist":"1.3km","min":3},"zigbangRating":null,"zigbangReviews":[],"daangnUrl":"https://realty.daangn.com/complexes/17368653?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D","listings":[{"rank":2,"articleNo":2667087258,"complexNo":"15573","complexKey":"boseong2","title":"보성황실타운2차 102동","complexName":"보성황실타운2차","dong":"사곡동","year":2001,"useDate":"2001.12.31 (25년차)","floor":"4/18층","isFirstFloor":false,"isTopFloor":false,"direction":"남향","rooms":"3/1개","supplyArea":78.73,"supplyPyeong":24,"exclArea":59.98,"exclPyeong":"18.1","deposit":100000000,"depositLabel":"1억원","kbDeal":120000000,"kbFloor":95000000,"kbCeiling":130000000,"kbDate":"2026-12-21","rebDealText":"1억 400","ratio":83.33,"floorRatio":105.26,"recentSale":{"date":"2026-12-10","floor":6,"price":130000000},"loan":80000000,"self":20000000,"gumiSupportYr":1200000,"grossMo23":153333,"netMo23":53333,"maintAvgWon":118773,"maintAvgText":"11만 8,773원","maintSummerText":"12만 7,868원","maintWinterText":"11만 7,558원","driveTime":"3분","driveDist":"1.3km","driveMin":3,"moveIn":"즉시입주 협의 가능","confirmLine":"집주인확인매물 2026. 12. 10.","desc":"일부수리되어집상태양호,중간라인,보증보험가입가능,즉시입주가능","realtorName":"화성공인중개사사무소","realtorPhone":"054-464-3801","loanLine":null,"elevator":true,"naverUrl":"https://fin.land.naver.com/articles/2667087258","gallery":[{"src":"images/cpx_15573_2.jpg","label":"보성황실타운2차 단지 외관","tag":"외관"},{"src":"images/dg_boseong2.webp","label":"보성황실타운2차 실매물 참고 사진 (당근부동산)","tag":"외관/참고"}]},{"rank":3,"articleNo":2669507137,"complexNo":"15573","complexKey":"boseong2","title":"보성황실타운2차 106동","complexName":"보성황실타운2차","dong":"사곡동","year":2001,"useDate":"2001.12.31 (25년차)","floor":"1/16층","isFirstFloor":true,"isTopFloor":false,"direction":"남향","rooms":"3/2개","supplyArea":107.97,"supplyPyeong":33,"exclArea":84.97,"exclPyeong":"25.7","deposit":135000000,"depositLabel":"1억 3,500만 원","kbDeal":160000000,"kbFloor":150000000,"kbCeiling":170000000,"kbDate":"2026-12-21","rebDealText":"1억 5,500","ratio":84.38,"floorRatio":90,"recentSale":{"date":"2026-12-12","floor":3,"price":120000000},"loan":108000000,"self":27000000,"gumiSupportYr":1200000,"grossMo23":207000,"netMo23":107000,"maintAvgWon":168268,"maintAvgText":"16만 8,268원","maintSummerText":"18만 1,154원","maintWinterText":"16만 6,547원","driveTime":"3분","driveDist":"1.3km","driveMin":3,"moveIn":"즉시입주","confirmLine":"집주인확인매물 2026. 12. 21.","desc":"1층이어도 일조권좋음,화장실씽크대수리,집상태께끗층간소음걱정없는1층즉시입주","realtorName":"은하수공인중개사사무소","realtorPhone":"054-464-3801","loanLine":null,"elevator":true,"naverUrl":"https://fin.land.naver.com/articles/2669507137","gallery":[{"src":"images/art_2669507137_1.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/art_2669507137_2.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/art_2669507137_3.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/cpx_15573_2.jpg","label":"보성황실타운2차 단지 외관","tag":"외관"},{"src":"images/dg_boseong2.webp","label":"보성황실타운2차 실매물 참고 사진 (당근부동산)","tag":"외관/참고"}]}],"gallery":[{"src":"images/cpx_15573_2.jpg","label":"보성황실타운2차 단지 외관","tag":"외관"},{"src":"images/dg_boseong2.webp","label":"보성황실타운2차 실매물 참고 사진 (당근부동산)","tag":"외관/참고"},{"src":"images/art_2669507137_1.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/art_2669507137_2.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/art_2669507137_3.jpg","label":"매물 내부 사진","tag":"내부"}],"hasInterior":true},{"complexNo":"15593","key":"daedong","name":"대동타운","dong":"임은동","addr":"경북 구미시 임은동 371-2 (임은길 55-2)","year":1994,"useDate":"1994.03.30 (33년차)","households":306,"builder":"삼보건설","elevator":true,"elevatorText":"있음 (18층)","parkingText":"191대 (세대당 0.62대)","parkingScore":"부족","sagokStation":"자차 약 8분","smellRisk":"낮음~보통","smellNote":"임은동 생활권이지만 북측 공단 인접 구간과 가까워 임장 시 체감 권장","pros":["보증금 4,000만(자기자금 800만), 월 이자 약 0.8만 원으로 압도적 주거비 절감","전세가율 74.07%(KB 5,400만), 강화마루·화장실 수리 완료, 즉시입주","채광 양호 및 왕산초 도보 9분, 사곡고 자차 7분"],"cons":["세대당 0.62대로 이중주차 빈번 (아침 출근 시 차 밀어야 하는 후기 존재)","도보권 상가가 다소 적고 구축 방음·단열 편차","일반 등록 매물이므로 집주인 확인·등기부 무융자 여부 별도 점검 필수"],"daangnSummary":"“채광 좋고 조용함” / “상가가 다소 적고 이중주차 밀고 출근해야 할 때가 있음”.","naverOwnPost":null,"drive":{"time":"7분","dist":"3.9km","min":7},"zigbangRating":3.5,"zigbangUrl":"https://www.zigbang.com/home/apt/danjis/12174","zigbangReviews":[{"status":"현재 거주 중","text":"유 초 중 까지는 계속 여기서 키울수있어요 고등학교는 좀 멀리있지만 걸어서도 갈수있는거리고요 주변 공장에서 일하시는 분들이라면 진짜 추천드립니다 뭐 마트나 편의점도 많고요 음식 시켜먹을곳도 정말 많습니다 일단 구미역이나 공단 가는 버스들이 3분정도만 걸어가면 있고 공장들도 주변에 있어서 출퇴근 편합니다 새벽6시부터 차막히고요 오후6시쯤되면 또 차막힙니다 코앞에 GS25와 중대형마트가있고 좀만 걸어가다보면 CU가 2개있고 중대형마트가 2개 더있습니다 롯데마트…"},{"status":"현재 거주 중","text":"위에 말했듯이 근처에 문화를 즐길 수 있는 커피숍 음식점 미용실과 마트 편의점이 근처에 있어서 멀리 안 가고도 충분히 의식주 해결할 수 있어요! 학교도 중학교 초등학교 근처라서 학부모님들 거주하시기에는 너무 좋은 거 같습니다!! 단, 공단동 근처라서 공기가 많이 쾌적하지 않다는 점! 기억해주셔요ㅜㅜ! 아차, 저희 아파트가 다른 아파트보다 조금 저렴한 편이에요! 저는 굉장히 만족하면서 거주 중입니다^^ 시내 (번화가)로 가는 버스노선이 작고, 배차시간도 길어…"},{"status":"현재 거주 중","text":"주변아파트에 비해 저렴하지만 층간소음보다 옆에집소음이 있어 추천은 못하겠음 마트가까운건지ㅡㅎ은거같습니다 걸어가면 정류장이지만 아직 버스노선이 많지않아 매번 택시타고 나가고 배차간격도 너무 길다보니 대중교통은 자주못씀 앞에는 마트 옆에는 주민센터와 세탁소 그리구 마을금고가있지만 인도가업다보니 아무래도 위험한거같네요 주차장관리가..아무래도 차 댈곳이없어서 저녁되면 맨날 찾기 힘들고 그리구 안에 시설하고 관리를 좀 철저히했음조겧습니다 베란다가 트여있어서 좋으나 …"},{"status":"2016년까지 거주","text":"가까이에 대형 마트 있고 번화가와 멀지않은 동내라 이동이 편이하다, 버스 노선 과 배차간격이 일정해 이동하기 매우편리하고 햇볕이 잘드는 아파트라 곰팡이도 없고 쾌적하지만 공장단지 근처라 공기의 질이 나쁜점이 있어 별4개를주엇다 많은 교통편(버스)가 배차시간짧게 운행하여 여러곳으로 자유롭게 다닐 수 있다,단 구미에는 지하철이 없기때문에 버스라는 제한적 교통수단이 존재한다.퇴근시간 출퇴근시간 교통체중이 극심해 대중교통을 적극 추천한다.. 주변엔 대형마트(홈플러…"}],"daangnUrl":"https://realty.daangn.com/complexes/17366732?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D","listings":[{"rank":5,"articleNo":2666628150,"complexNo":"15593","complexKey":"daedong","title":"대동타운 1동","complexName":"대동타운","dong":"임은동","year":1994,"useDate":"1994.03.30 (33년차)","floor":"2/18층","isFirstFloor":false,"isTopFloor":false,"direction":"남향","rooms":"2/1개","supplyArea":87.85,"supplyPyeong":27,"exclArea":59.96,"exclPyeong":"18.1","deposit":40000000,"depositLabel":"4,000만 원","kbDeal":54000000,"kbFloor":49000000,"kbCeiling":57000000,"kbDate":"2026-12-21","rebDealText":"4,750","ratio":74.07,"floorRatio":81.63,"recentSale":{"date":"2026-10-27","floor":10,"price":45000000},"loan":32000000,"self":8000000,"gumiSupportYr":640000,"grossMo23":61333,"netMo23":8000,"maintAvgWon":86590,"maintAvgText":"8만 6,590원","maintSummerText":"8만 5,623원","maintWinterText":"8만 7,731원","driveTime":"7분","driveDist":"3.9km","driveMin":7,"moveIn":"즉시입주","confirmLine":"일반 등록 매물","desc":"귀한전세매물,강화마루,화장실수리됨 등록 2026. 12. 08.","realtorName":"임오 공인중개사","realtorPhone":"054-462-1376","loanLine":null,"elevator":true,"naverUrl":"https://fin.land.naver.com/articles/2666628150","gallery":[]}],"gallery":[],"hasInterior":false},{"complexNo":"105757","key":"samdo","name":"구미임은삼도뷰엔빌W","dong":"임은동","addr":"경북 구미시 임은동 822 (왕산로 28-12)","year":2015,"useDate":"2015.05.28 (12년차)","households":994,"builder":"삼도주택(주)","elevator":true,"elevatorText":"있음 (17층 계단식)","parkingText":"1,164대 (세대당 1.17대 · 지하주차장)","parkingScore":"양호","sagokStation":"자차 약 7~8분 (도보 이동은 다소 멂)","smellRisk":"낮음","smellNote":"1공단 중심에서 남측·산자락 안쪽으로 비켜나 악취 영향이 가장 적은 편","pros":["유일한 2011년 이후 준신축(2015) + 1억 5,000만 이하 + 보증보험 권역 매물","지하주차장·헬스장·골프연습장·초품아(왕산초 도보 1분) 등 쾌적한 대단지 관리","남구미IC·3사 대형마트(자차 5~10분)·왕산 산책로 인접, 공단 악취 최소"],"cons":["KB 일반가(1억 6,850만) 대비 전세가율 89.02% 턱걸이 (한국부동산원 1억 6,600만=90.36%)","단지 주변 외식·상권이 약해 자차 생활 권장 (바로 옆 상모동 상권 이용)","탑층(17/17층)이라 여름 냉방·천장 누수 점검 필요, 입주일 2027.02.18 고정"],"daangnSummary":"조용하고 공기 쾌적하며 단지 관리가 잘 된다는 후기가 다수. 다만 주변 상권이 부족해 자차가 편리함.","naverOwnPost":"입주민: “구조며 1공단 출퇴근은 참 좋습니다. 안타까운 건 가격 때문인지 내부 자재는 좀 아쉬운 편…” (4년 전)","drive":{"time":"6분","dist":"3.5km","min":6},"zigbangRating":4.1,"zigbangUrl":"https://www.zigbang.com/home/apt/danjis/23789","zigbangReviews":[{"status":"현재 거주 중","text":"출퇴근 가깝고, ic가깝고,  3사마트 가깝고, 헬스장 훌륭하고, 준신축 초품아, 특히 어린 자녀 키우기 딱임. 싸고 가성비 갑임. 나무랄거 없음 출퇴근 거리가 가까워요. 버스타기 불편한점은 있으나 자차 있으면 문제될거 전혀 없음. Ic가 가까워서 접근성 좋음 상권이 약하다고 하나 대백마트 있고,  아파트 상가에 있을꺼 다 있고, 공원도 있고, 유흥가 없어서 좋아요, 3사 대형마트 가깝고, ic가까워서 좋음 특히 아파트 헬스장이 웬만한 헬스장 시설보다 좋아…"},{"status":"2021년까지 거주","text":"동네 조용하고, 층간소음도 전혀없어요(잘지엇음) 학교도있고 초등핵교까지 끝내주게 좋아요 가성비 이만한 아파트 없음 구미는 일부 아파트 말고는 다들 차타고 다녀야함. 마트, ic 다 가까움. 가성비 이만한 아파트 없음 대형마트, IC, 뒷동산, 초등,중등, 식자재마트  다있습니다^^ 가성비 이만한 아파트 없음 항시 깔끔함, 주차공간은 좀 부족함...애들 키우는집이 거의 100프로라서 가구당 주차대수는 1.75대인데 실제 가구당 2대씩 있음.. 가성비 이만한 …"},{"status":"현재 거주 중","text":"상권이 약한게 단점이나 구조며 층간소음등 만족하면 살아요. 초등 .. 남아는 중등까지 키우기좋아요. 구미 전제척으로 대중교통은 안좋으니 건너띄고 남구미IC가깝고 집앞에 도로가 넓어 차도 안막혀요. 집앞에 편의점 식자재마트있고 차로 5~10분거리에 3사마트 다있어서 편리합니다. 집뒤에 산책로 등산로있어서 좋아요. 단지 깨끗하고 안좋은거 없는거같아요. 택배보관도 잘해주시고 관리실직원들도 친절해요. 여름에 물놀이장도 좋아요. 32평 층간소음 느낀적없이 넘 조용해…"},{"status":"현재 거주 중","text":"한줄요약으로 가족이 산다해도 추천 할 아파트입니다 살면서 단 한번도 불편함을 느끼지 못했네요 대주교통 이용에 있어선 구미 자체가 불편하니 배제하고 자차이용시 IC가 근처에 있어 교외 이동이 편하고 국내 대형마트 3사가 모두 차량 5분이면 이동가능 해서 좋아요 바로 옆동이 구미 상권지역인 상모동이 있어 필요시 이용하기 용이하고 초등학교 등교가 아파트 정문에서 30초면 도착할 수 있어요 단지 상가에 대형 식자제마트도 존재해 기본적인 장을 보기에도 너무 좋아요 …"},{"status":"2017년까지 거주","text":"특히 아이들 키우기에 너무좋고 주변에 인프라가 구축되어있어서 좋아요 교통도 너무편리합니다 예전에 소도로였으나 현재 왕복8차선으로 확장공사로 교통정체가 전혀없으며 남구미IC랑 가까워서 너무편리합니다 대형마트.병원.교육환경이 좋습니다 특히 왕산초등학교는 2018년 2019년도  2년연속 오케스트라 전국대회에서 2연패에 달성하였고 현재는 예술거점학교로 선정되어서 전국에서 각방을 받고있네요 뉴스에 기사 실려있네요 경로당.휘트니스센터.스터디룸.키즈카페.스크린연습장.…"}],"daangnUrl":"https://realty.daangn.com/complexes/17367414?af=%7B%22salesTypes%22%3A%5B%22APART%22%5D%7D","listings":[{"rank":1,"articleNo":2670198372,"complexNo":"105757","complexKey":"samdo","title":"구미임은삼도뷰엔빌W 102동","complexName":"구미임은삼도뷰엔빌W","dong":"임은동","year":2015,"useDate":"2015.05.28 (12년차)","floor":"17/17층","isFirstFloor":false,"isTopFloor":true,"direction":"남동향","rooms":"3/2개","supplyArea":79.87,"supplyPyeong":24,"exclArea":59.96,"exclPyeong":"18.1","deposit":150000000,"depositLabel":"1억 5,000만 원","kbDeal":168500000,"kbFloor":150000000,"kbCeiling":171500000,"kbDate":"2026-12-21","rebDealText":"1억 6,600","ratio":89.02,"floorRatio":100,"recentSale":{"date":"2026-12-01","floor":12,"price":168000000},"loan":120000000,"self":30000000,"gumiSupportYr":1200000,"grossMo23":230000,"netMo23":130000,"maintAvgWon":152376,"maintAvgText":"15만 2,376원","maintSummerText":"17만 9,487원","maintWinterText":"14만 8,101원","driveTime":"6분","driveDist":"3.5km","driveMin":6,"moveIn":"2027년 02월 18일","confirmLine":"집주인확인매물 2026. 12. 24.","desc":"일조권,뷰 엄청 좋음. 내부 깔끔함. 27.2월입주","realtorName":"금공인중개사사무소","realtorPhone":"054-451-8949010-5248-3300","loanLine":null,"elevator":true,"naverUrl":"https://fin.land.naver.com/articles/2670198372","gallery":[{"src":"images/art_2670198372_1.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/art_2670198372_2.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/fp_105757_t1.jpg","label":"구미임은삼도뷰엔빌W 평면도","tag":"평면도"}]}],"gallery":[{"src":"images/art_2670198372_1.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/art_2670198372_2.jpg","label":"매물 내부 사진","tag":"내부"},{"src":"images/fp_105757_t1.jpg","label":"구미임은삼도뷰엔빌W 평면도","tag":"평면도"}],"hasInterior":true}],"waitCards":[{"complexNo":"26149","key":"paradia","name":"공단파라디아","dong":"공단동","year":"2011.07 (1,280세대)","kbInfo":"KB 매매 일반가 1억 7,000만 / 전세 일반가 1억 4,250만 (110B1㎡, 26.12.25)","status":"현재 전세 0건 (월세 1건)","park":"세대당 1.2대 (총 1,554대 · 차단기 관리)","zigbangRating":3.6,"pros":"1.5억 이하 예산에 딱 맞는 준신축 대단지, 롯데시네마·스타벅스·종합병원·터미널 도보권","cons":"공단 인접 화학약품 냄새 체감 후기, 층간/벽간 소음 다소 아쉬움","naverUrl":"https://fin.land.naver.com/complexes/26149?tab=article&articleTradeTypes=B1","gallery":[],"zigbangUrl":"https://www.zigbang.com/home/apt/danjis/18380","topReview":"신혼이나 혼자살기 나쁘지 않음. 초등학생 자녀가 있을경우 이사하는게 나을거 같음. 아파트 구조가 이상한지 층간방음이 다른아파트 대비 아예 안되는 수준 남구미ic 올리기도 좋고 택시, 버스 다 잘 되어있음. 공단동 근처로 출퇴근하기도 용이함. 공단쪽이라 냄새가 날때가 있음. 마트나 주변 먹거리는 생각보다 잘되어 있지만 번화"},{"complexNo":"120913","key":"misozium","name":"구미송정미소지움","dong":"송정동","year":"2018.10 (140세대)","kbInfo":"KB 매매 일반가 2억 / 전세 일반가 1억 7,250만 (101㎡, 26.12.25)","status":"현재 전세 0건","park":"세대당 1.3대 (총 177대)","zigbangRating":null,"pros":"송정동 준신축(2018), 조용하고 대형마트 접근성·주차 여유 양호(입주민 후기)","cons":"주력 101㎡는 1.5억 초과 가능성이 높고, 소형 평형(전용 53㎡ 등) 매물 대기 필요","naverUrl":"https://fin.land.naver.com/complexes/120913?tab=article&articleTradeTypes=B1","gallery":[],"zigbangUrl":"https://www.zigbang.com/home/apt/danjis/51803","topReview":null},{"complexNo":"173637","key":"hoban","name":"구미호반써밋엘리트시티","dong":"산동읍(확장단지)","year":"2019.03 (2,092세대)","kbInfo":"KB시세 미등재 (최근 실거래 매매 1억 9,700만 / 전세 1억 5,000만, 83A㎡)","status":"현재 전세 0건 (월세 1건)","park":"세대당 1.2대 (총 2,537대 · 실내 연결)","zigbangRating":null,"pros":"2019년 신축 대단지, 헬스장·골프연습장, 1공단과 완전 분리된 쾌적한 주거환경 (당근 후기 78개)","cons":"사곡고 자차 약 20~25분, 현재 KB시세 미등재 상태라 HUG 심사 기준(실거래/공시가) 사전 확인 필수","naverUrl":"https://fin.land.naver.com/complexes/173637?tab=article&articleTradeTypes=B1","gallery":[],"zigbangUrl":"https://www.zigbang.com/home/apt/danjis/51134","topReview":null}],"stats":{"totalPhotos":13,"totalReviews":23}};
+    const GALLERIES = {};
+    for (const c of DATA.complexCards) GALLERIES["cpx:" + c.complexNo] = c.gallery;
+    for (const w of DATA.waitCards) GALLERIES["wait:" + w.complexNo] = w.gallery;
+
+    /* 1. Filter & Sort Complex Cards */
+    const state = { dong: "all", elev: false, photo: false, sort: "recommend" };
+    const listEl = document.getElementById("complex-list");
+
+    function applyFilters() {
+      const cards = [...listEl.querySelectorAll(".complex-card")];
+      for (const card of cards) {
+        const matchDong = state.dong === "all" || card.dataset.dong === state.dong;
+        const matchElev = !state.elev || card.dataset.elev === "1";
+        const matchPhoto = !state.photo || card.dataset.hasInterior === "1";
+        card.hidden = !(matchDong && matchElev && matchPhoto);
+      }
+      cards.sort((a, b) => {
+        if (state.sort === "drive") return Number(a.dataset.drive) - Number(b.dataset.drive);
+        if (state.sort === "ratio") return Number(a.dataset.ratio) - Number(b.dataset.ratio);
+        if (state.sort === "cost") return Number(a.dataset.cost) - Number(b.dataset.cost);
+        return Number(a.dataset.order) - Number(b.dataset.order);
+      });
+      for (const c of cards) listEl.appendChild(c);
+    }
+
+    document.querySelectorAll('[data-filter="dong"]').forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.dong = btn.dataset.val;
+        document.querySelectorAll('[data-filter="dong"]').forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+        applyFilters();
+      });
+    });
+    document.getElementById("filter-elev").addEventListener("click", (e) => {
+      state.elev = !state.elev;
+      e.currentTarget.setAttribute("aria-pressed", String(state.elev));
+      applyFilters();
+    });
+    document.getElementById("filter-photo").addEventListener("click", (e) => {
+      state.photo = !state.photo;
+      e.currentTarget.setAttribute("aria-pressed", String(state.photo));
+      applyFilters();
+    });
+    document.getElementById("complex-sort").addEventListener("change", (e) => {
+      state.sort = e.target.value;
+      applyFilters();
+    });
+
+    /* 2. Accessible Tabs (with beforematch & keyboard fallback) */
+    document.querySelectorAll(".cpx-reviews").forEach((wrap) => {
+      const tabs = [...wrap.querySelectorAll('[role="tab"]')];
+      const panels = [...wrap.querySelectorAll('[role="tabpanel"]')];
+
+      function activate(selectedTab, focusIt = false) {
+        tabs.forEach((tab, idx) => {
+          const active = tab === selectedTab;
+          tab.setAttribute("aria-selected", String(active));
+          tab.toggleAttribute("focusgroupstart", active);
+          const p = panels[idx];
+          if (active) {
+            p.hidden = false;
+            p.setAttribute("tabindex", "0");
+          } else {
+            p.hidden = "until-found";
+            p.removeAttribute("tabindex");
+          }
+        });
+        if (focusIt) selectedTab.focus();
+        selectedTab.scrollIntoView({ block: "nearest", inline: "nearest" });
+      }
+
+      tabs.forEach((tab, idx) => {
+        tab.addEventListener("click", () => activate(tab));
+        tab.addEventListener("keydown", (e) => {
+          if (e.key === "ArrowRight") { e.preventDefault(); activate(tabs[(idx + 1) % tabs.length], true); }
+          if (e.key === "ArrowLeft") { e.preventDefault(); activate(tabs[(idx - 1 + tabs.length) % tabs.length], true); }
+          if (e.key === "Home") { e.preventDefault(); activate(tabs[0], true); }
+          if (e.key === "End") { e.preventDefault(); activate(tabs[tabs.length - 1], true); }
+        });
+        panels[idx].addEventListener("beforematch", () => activate(tab));
+      });
+    });
+
+    /* 3. Sortable Comparison Table */
+    let tblDir = 1, tblCol = "";
+    const tbody = document.querySelector("#compare-table tbody");
+    document.querySelectorAll(".sort-th").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const col = btn.dataset.sort;
+        tblDir = tblCol === col ? -tblDir : (col === "year" ? -1 : 1);
+        tblCol = col;
+        const rows = [...tbody.querySelectorAll("tr")];
+        rows.sort((a, b) => (Number(a.dataset[col]) - Number(b.dataset[col])) * tblDir);
+        rows.forEach((r) => tbody.appendChild(r));
+      });
+    });
+
+    /* 4. Monthly Housing Cost Simulator */
+    const simPreset = document.getElementById("sim-preset");
+    const simDeposit = document.getElementById("sim-deposit");
+    const simMaint = document.getElementById("sim-maint");
+    const simGumi = document.getElementById("sim-gumi");
+    let simRate = 2.3;
+
+    const fmtWonMan = (won) => {
+      const man = Math.round(won / 10000);
+      if (man >= 10000) {
+        const eok = Math.floor(man / 10000);
+        const rem = man % 10000;
+        return rem ? (eok + "억 " + rem.toLocaleString() + "만 원") : (eok + "억 원");
+      }
+      return man.toLocaleString() + "만 원";
+    };
+
+    function updateSim() {
+      const deposit = Math.max(0, Number(simDeposit.value) || 0) * 10000;
+      const maint = Math.max(0, Number(simMaint.value) || 0) * 10000;
+      const loan = Math.min(Math.round(deposit * 0.8), 150000000);
+      const self = deposit - loan;
+      const annualInt = loan * (simRate / 100);
+      const grossMo = annualInt / 12;
+      const supportYr = simGumi.checked ? Math.min(loan * 0.02, 1200000) : 0;
+      const supportMo = supportYr / 12;
+      const netMo = Math.max(0, grossMo - supportMo);
+      const totalMo = netMo + maint;
+      // HUG approx 0.14% per year * 2 years (approximate guide for apartments <=1.5억)
+      const hug2yr = Math.round(deposit * 0.0014 * 2);
+      const hugAfter = Math.max(0, hug2yr - 400000);
+
+      document.getElementById("sim-loan").textContent = fmtWonMan(loan);
+      document.getElementById("sim-self").textContent = fmtWonMan(self);
+      document.getElementById("sim-gross").textContent = (grossMo / 10000).toFixed(1) + "만 원";
+      document.getElementById("sim-support").textContent = simGumi.checked ? ("-" + (supportMo / 10000).toFixed(1) + "만 원") : "0원 (미적용)";
+      document.getElementById("sim-net").textContent = (netMo / 10000).toFixed(1) + "만 원";
+      document.getElementById("sim-total").textContent = "약 " + (totalMo / 10000).toFixed(1) + "만 원";
+      document.getElementById("sim-hug").textContent =
+        "약 " + Math.round(hug2yr / 10000) + "만 → 환급 후 " + (hugAfter === 0 ? "0원 (전액 지원)" : ("약 " + Math.round(hugAfter / 10000) + "만 원"));
+    }
+
+    simPreset.addEventListener("change", () => {
+      if (simPreset.value !== "custom") {
+        const l = DATA.listings.find((x) => String(x.articleNo) === simPreset.value);
+        if (l) {
+          simDeposit.value = Math.round(l.deposit / 10000);
+          simMaint.value = (l.maintAvgWon / 10000).toFixed(1);
+        }
+      }
+      updateSim();
+    });
+    simDeposit.addEventListener("input", () => { simPreset.value = "custom"; updateSim(); });
+    simMaint.addEventListener("input", updateSim);
+    simGumi.addEventListener("change", updateSim);
+    document.querySelectorAll("[data-rate]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        simRate = Number(btn.dataset.rate);
+        document.querySelectorAll("[data-rate]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+        updateSim();
+      });
+    });
+    updateSim();
+
+    /* 5. Native Dialog Lightbox + Safari closedBy fallback */
+    const dialog = document.getElementById("photo-lightbox");
+    const lbImg = document.getElementById("lb-img");
+    const lbCap = document.getElementById("lb-caption");
+    const lbCnt = document.getElementById("lb-counter");
+    const lbTitle = document.getElementById("lightbox-title");
+    const lbPrev = document.getElementById("lb-prev");
+    const lbNext = document.getElementById("lb-next");
+    let lbList = [], lbIdx = 0;
+
+    function renderLb() {
+      const item = lbList[lbIdx];
+      if (!item) return;
+      lbImg.src = item.src;
+      lbImg.alt = item.label;
+      lbCap.textContent = item.label;
+      lbTitle.textContent = "[" + item.tag + "] 사진 보기";
+      lbCnt.textContent = (lbIdx + 1) + " / " + lbList.length;
+      lbPrev.hidden = lbList.length <= 1;
+      lbNext.hidden = lbList.length <= 1;
+    }
+
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-cpx], [data-wait]");
+      if (!btn) return;
+      const key = btn.dataset.cpx ? ("cpx:" + btn.dataset.cpx) : ("wait:" + btn.dataset.wait);
+      lbList = GALLERIES[key] || [];
+      lbIdx = Number(btn.dataset.idx) || 0;
+      if (!lbList.length) return;
+      renderLb();
+      dialog.showModal();
+    });
+
+    lbPrev.addEventListener("click", () => { lbIdx = (lbIdx - 1 + lbList.length) % lbList.length; renderLb(); });
+    lbNext.addEventListener("click", () => { lbIdx = (lbIdx + 1) % lbList.length; renderLb(); });
+    document.getElementById("lb-close-btn").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft" && lbList.length > 1) { lbIdx = (lbIdx - 1 + lbList.length) % lbList.length; renderLb(); }
+      if (e.key === "ArrowRight" && lbList.length > 1) { lbIdx = (lbIdx + 1) % lbList.length; renderLb(); }
+    });
+    // Fallback for browsers without <dialog closedby="any">
+    if (!("closedBy" in HTMLDialogElement.prototype)) {
+      let pressedOutside = false;
+      const outside = (e) => {
+        const r = dialog.getBoundingClientRect();
+        return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      };
+      dialog.addEventListener("pointerdown", (e) => { pressedOutside = outside(e); });
+      dialog.addEventListener("pointerup", (e) => { if (pressedOutside && outside(e)) dialog.close(); });
+    }
+
+    /* 6. Checklist (localStorage) + Copy Clauses */
+    const CHK_KEY = "gumi_sagok_checklist_v1";
+    const savedChk = JSON.parse(localStorage.getItem(CHK_KEY) || "{}");
+    const chkInputs = [...document.querySelectorAll("[data-chk]")];
+    const chkProg = document.getElementById("chk-progress");
+
+    function updateChkUi() {
+      let done = 0;
+      for (const inp of chkInputs) {
+        inp.closest(".chk-item").classList.toggle("done", inp.checked);
+        if (inp.checked) done++;
+      }
+      chkProg.textContent = done + " / " + chkInputs.length + " 완료";
+    }
+    for (const inp of chkInputs) {
+      inp.checked = Boolean(savedChk[inp.dataset.chk]);
+      inp.addEventListener("change", () => {
+        savedChk[inp.dataset.chk] = inp.checked;
+        localStorage.setItem(CHK_KEY, JSON.stringify(savedChk));
+        updateChkUi();
+      });
+    }
+    updateChkUi();
+
+    document.querySelectorAll("[data-copy]").forEach((btn) => {
+      if (btn.tagName === "A") return;
+      btn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(btn.dataset.copy);
+          document.getElementById("copy-toast").textContent = "✅ 특약 문구가 클립보드에 복사되었습니다.";
+          setTimeout(() => { document.getElementById("copy-toast").textContent = ""; }, 2500);
+        } catch {
+          document.getElementById("copy-toast").textContent = "브라우저 보안 정책으로 자동 복사가 제한되었습니다. 드래그해 복사하세요.";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
